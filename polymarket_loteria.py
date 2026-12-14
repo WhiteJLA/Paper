@@ -117,6 +117,7 @@ def reservado(e):
 def escanear(e):
     """Busca mercados abiertos y pone órdenes a 0,5¢ en resultados baratos."""
     vistos, nuevas, candidatos = set(), 0, []
+    e["errores_escaneo"] = 0
     fin_min = datetime.fromtimestamp(ahora() + CANCELAR_ANTES_SEG + 3600, timezone.utc).strftime("%Y-%m-%d")
     for tag in TAGS:
         off = 0
@@ -124,7 +125,7 @@ def escanear(e):
             try:
                 evs = get(f"{GAMMA}/events?tag_slug={tag}&closed=false&active=true&end_date_min={fin_min}&limit=100&offset={off}") or []
             except Exception as ex:
-                print(f"  gamma {tag}: {ex}"); break
+                print(f"  gamma {tag}: {ex}"); e["errores_escaneo"] += 1; break
             if not evs:
                 break
             off += len(evs)
@@ -312,7 +313,9 @@ def guardar_reporte_md(e):
 def una_pasada(e):
     """Un ciclo completo y termina (para GitHub Actions / cron)."""
     if ahora() - e.get("ult_escaneo", 0) > ESCANEO_SEG:
-        print("Buscando mercados..."); n = escanear(e); e["ult_escaneo"] = ahora()
+        print("Buscando mercados..."); n = escanear(e)
+        if e.get("errores_escaneo", 0) < len(TAGS):   # no marcar como hecho si fallaron todas las búsquedas
+            e["ult_escaneo"] = ahora()
         print(f"  {n} órdenes nuevas | total puestas {len(e['ordenes'])}")
         guardar(e)
     revisar_llenados(e)
