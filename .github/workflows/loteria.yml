@@ -1,0 +1,42 @@
+name: Loteria paper trading
+
+on:
+  schedule:
+    # Cada 15 min (repo PÚBLICO = minutos gratis ilimitados).
+    # Si el repo es PRIVADO cambia a "*/30 * * * *" para no pasarte de los 2.000 min gratis al mes.
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}   # botón "Run workflow" para correrlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: loteria
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Un ciclo de paper trading
+        run: python3 polymarket_loteria.py --una-vez
+
+      - name: Guardar estado en el repo
+        run: |
+          git config user.name "loteria-bot"
+          git config user.email "loteria-bot@users.noreply.github.com"
+          git add -A loteria_estado.json loteria_trades.csv REPORTE.md 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "paper: $(date -u +%Y-%m-%d_%H:%M)"
+            git pull --rebase -q || true
+            git push
+          fi
