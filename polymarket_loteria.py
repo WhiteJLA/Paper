@@ -20,7 +20,7 @@ Uso:
   python3 polymarket_loteria.py --reset    -> borra todo y parte de cero
   python3 polymarket_loteria.py --una-vez  -> un ciclo y termina (lo usa GitHub Actions)
 """
-import argparse, csv, json, os, statistics, time, urllib.request, urllib.error
+import argparse, csv, gzip, json, os, statistics, time, urllib.request, urllib.error
 from datetime import datetime, timezone
 
 CAPITAL = 200.0
@@ -46,14 +46,17 @@ CLOB = "https://clob.polymarket.com"
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, "loteria_estado.json")
 LOG = os.path.join(AQUI, "loteria_trades.csv")
-UA = {"User-Agent": "polymarket-loteria-paper/1.0 (read-only; github.com/WhiteJLA/paper)", "Accept": "application/json"}
+UA = {"User-Agent": "polymarket-loteria-paper/1.0 (read-only; github.com/WhiteJLA/paper)", "Accept": "application/json", "Accept-Encoding": "gzip"}
 
 
 def get(url, intentos=4):
     for i in range(intentos):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                return json.loads(r.read().decode())
+                datos = r.read()
+                if r.headers.get("Content-Encoding", "").lower() == "gzip" or datos[:2] == b"\x1f\x8b":
+                    datos = gzip.decompress(datos)
+                return json.loads(datos.decode())
         except urllib.error.HTTPError as e:
             if e.code == 429:
                 time.sleep(2 * (i + 1)); continue
