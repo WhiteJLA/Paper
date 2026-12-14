@@ -46,7 +46,7 @@ CLOB = "https://clob.polymarket.com"
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, "loteria_estado.json")
 LOG = os.path.join(AQUI, "loteria_trades.csv")
-UA = {"User-Agent": "Mozilla/5.0 (paper-loteria, read-only)"}
+UA = {"User-Agent": "polymarket-loteria-paper/1.0 (read-only; github.com/WhiteJLA/paper)", "Accept": "application/json"}
 
 
 def get(url, intentos=4):
@@ -60,7 +60,11 @@ def get(url, intentos=4):
             if e.code == 404:
                 return None
             if i == intentos - 1:
-                raise
+                try:
+                    cuerpo = e.read()[:200].decode(errors="replace")
+                except Exception:
+                    cuerpo = ""
+                raise RuntimeError(f"HTTP {e.code} en {url.split('?')[0]}: {cuerpo}")
         except Exception:
             if i == intentos - 1:
                 raise
