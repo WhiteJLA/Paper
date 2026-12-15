@@ -4,7 +4,7 @@ on:
   schedule:
     # Cada 15 min (repo PÚBLICO = minutos gratis ilimitados).
     # Si el repo es PRIVADO cambia a "*/30 * * * *" para no pasarte de los 2.000 min gratis al mes.
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}   # botón "Run workflow" para correrlo a mano
 
 permissions:
