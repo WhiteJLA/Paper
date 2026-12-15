@@ -1,4 +1,4 @@
-name: Loteria paper trading
+name: Bots paper trading (loteria + copia + dashboard)
 
 on:
   schedule:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   correr:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -25,14 +25,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Un ciclo de paper trading
-        run: python3 polymarket_loteria.py --una-vez
+      - name: Lotería (un ciclo)
+        run: python3 polymarket_loteria.py --una-vez || echo "loteria fallo"
+
+      - name: Copia de traders (un ciclo)
+        run: python3 polymarket_copia.py --una-vez || echo "copia fallo"
+
+      - name: Datos del dashboard
+        run: python3 generar_dashboard.py
 
       - name: Guardar estado en el repo
         run: |
           git config user.name "loteria-bot"
           git config user.email "loteria-bot@users.noreply.github.com"
-          for f in loteria_estado.json loteria_trades.csv REPORTE.md; do [ -f "$f" ] && git add "$f"; done
+          for f in loteria_estado.json loteria_trades.csv REPORTE.md copia_estado.json copia_trades.csv docs/data.json docs/historial.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else

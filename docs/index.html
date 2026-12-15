@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bots Polymarket · paper trading</title>
+<style>
+  :root { --bg:#0e1116; --card:#161b22; --line:#262d36; --txt:#e6edf3; --mut:#8b949e; --verde:#2ea043; --rojo:#da3633; --amar:#d29922; --azul:#388bfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:1100px; margin:0 auto; padding:20px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:17px; margin:28px 0 12px; }
+  .mut { color:var(--mut); font-size:13px; }
+  .top { display:flex; flex-wrap:wrap; gap:12px; align-items:stretch; margin-top:16px; }
+  .kpi { flex:1 1 200px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .kpi .v { font-size:26px; font-weight:650; margin-top:2px; }
+  .decision { border-radius:10px; padding:16px 18px; margin-top:16px; border:1px solid var(--line); background:var(--card); }
+  .decision.ganador { border-color:var(--verde); } .decision.ninguna { border-color:var(--rojo); } .decision.espera { border-color:var(--amar); }
+  .decision b { font-size:17px; display:block; margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .bot { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; border-top:4px solid var(--line); }
+  .bot.verde { border-top-color:var(--verde); } .bot.rojo { border-top-color:var(--rojo); } .bot.neutro, .bot.temprano { border-top-color:var(--amar); }
+  .bot h3 { margin:0; font-size:16px; } .bot .est { font-size:13px; color:var(--mut); margin:4px 0 12px; min-height:36px; }
+  .row { display:flex; justify-content:space-between; gap:8px; padding:5px 0; border-bottom:1px solid var(--line); font-size:14px; }
+  .row:last-child { border-bottom:0; } .row span:first-child { color:var(--mut); }
+  .big { display:flex; align-items:baseline; gap:10px; margin-bottom:10px; }
+  .big .v { font-size:28px; font-weight:650; } .pos { color:var(--verde); } .neg { color:var(--rojo); }
+  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:20px; border:1px solid var(--line); color:var(--mut); margin-left:6px; vertical-align:middle; }
+  .tag.verde { color:var(--verde); border-color:var(--verde); } .tag.rojo { color:var(--rojo); border-color:var(--rojo); } .tag.neutro, .tag.temprano { color:var(--amar); border-color:var(--amar); }
+  .chart { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; position:relative; }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; margin:4px 4px 8px; } .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; }
+  .tip { position:absolute; pointer-events:none; background:#000c; border:1px solid var(--line); padding:6px 8px; border-radius:6px; font-size:12px; display:none; white-space:nowrap; }
+  table { width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; } th { color:var(--mut); font-weight:500; font-size:13px; }
+  .tablewrap { overflow-x:auto; }
+  a { color:var(--azul); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Bots de Polymarket · paper trading</h1>
+  <div class="mut">Plata de mentira, precios reales. Se actualiza solo cada ~15 min desde GitHub Actions. <span id="act"></span></div>
+
+  <div class="top">
+    <div class="kpi"><div class="mut">Capital total (sin observación)</div><div class="v" id="kCap">—</div></div>
+    <div class="kpi"><div class="mut">Valor hoy</div><div class="v" id="kVal">—</div></div>
+    <div class="kpi"><div class="mut">Resultado</div><div class="v" id="kRes">—</div></div>
+  </div>
+  <div class="decision" id="dec"><b>Cargando…</b></div>
+
+  <h2>Cada bot</h2>
+  <div class="grid" id="bots"></div>
+
+  <h2>Valor de cada bot en el tiempo</h2>
+  <div class="chart" id="chartBox"><div class="legend" id="leg"></div><svg id="chart" width="100%" height="260"></svg><div class="tip" id="tip"></div></div>
+
+  <h2>Bots que analizamos y no se pueden copiar</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Trader</th><th>Ganó (real)</th><th>Cómo gana</th><th>Por qué no se copia</th></tr>
+    <tr><td>cigarettes</td><td class="pos">+$129k</td><td>Market maker; sus apuestas pierden y gana por premios</td><td>Órdenes puestas; cayó $1,2M en 5 meses</td></tr>
+    <tr><td>mo-money / OhioAI</td><td class="pos">+$95k / +$31k mes</td><td>Market maker en Bitcoin 5 min</td><td>95% órdenes puestas</td></tr>
+    <tr><td>goodfallen</td><td class="pos">+$217k</td><td>Market maker + reembolsos de Polymarket</td><td>Maker; la mitad depende de un programa de la plataforma</td></tr>
+    <tr><td>norm1e69</td><td class="pos">+$169k</td><td>Bitcoin 5 min</td><td>Dejó de ganar hace semanas</td></tr>
+    <tr><td>melonmanm</td><td class="pos">+$146k</td><td>Lotería a 0,1–1¢ con órdenes puestas</td><td>Se imita (bot Lotería), no se copia</td></tr>
+    <tr><td>pleaseletmealone</td><td class="pos">+$358k mes</td><td>Arbitraje creando fichas en el contrato</td><td>Infraestructura y capital</td></tr>
+    <tr><td>45hfgh / jackpeter888</td><td class="pos">+$115k / +$76k</td><td>Esports y NBA en vivo a 96–99¢</td><td>Velocidad y capital</td></tr>
+    <tr><td>EAFahAbr (memecoins)</td><td class="pos">+80%</td><td>Scalper de menos de 1 minuto</td><td>Velocidad</td></tr>
+  </table></div>
+  <p class="mut">Análisis de datos públicos, no asesoría financiera.</p>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const money = v => (v < 0 ? "−$" : "$") + Math.abs(v).toLocaleString("es-CL", {minimumFractionDigits:2, maximumFractionDigits:2});
+const sign = v => (v >= 0 ? "+" : "−") + "$" + Math.abs(v).toLocaleString("es-CL", {minimumFractionDigits:2, maximumFractionDigits:2});
+const COLORS = ["#388bfd","#2ea043","#d29922","#a371f7","#f778ba","#39c5cf"];
+function el(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; }
+
+async function cargar() {
+  const nocache = "?t=" + Date.now();
+  const [data, hist] = await Promise.all([fetch("data.json" + nocache).then(r => r.json()), fetch("historial.json" + nocache).then(r => r.json()).catch(() => [])]);
+  $("act").textContent = "Última actualización: " + new Date(data.actualizado * 1000).toLocaleString("es-CL");
+  const res = data.total.valor - data.total.capital;
+  $("kCap").textContent = money(data.total.capital);
+  $("kVal").textContent = money(data.total.valor);
+  $("kRes").textContent = sign(res) + " (" + (100 * res / data.total.capital).toFixed(1) + "%)";
+  $("kRes").className = "v " + (res >= 0 ? "pos" : "neg");
+  const d = $("dec"); d.className = "decision " + data.decision.tipo; d.replaceChildren(el("b", "", "¿Con qué estrategia nos quedamos? " + data.decision.titulo), el("div", "mut", data.decision.texto));
+
+  const g = $("bots"); g.replaceChildren();
+  data.bots.forEach(b => {
+    const c = el("div", "bot " + b.estado);
+    const h = el("h3", "", b.nombre); h.appendChild(el("span", "tag " + b.estado, b.estado_texto)); c.appendChild(h);
+    c.appendChild(el("div", "est", b.estrategia));
+    const big = el("div", "big"); big.appendChild(el("span", "v " + (b.resultado >= 0 ? "pos" : "neg"), sign(b.resultado)));
+    big.appendChild(el("span", b.retorno >= 0 ? "pos" : "neg", (b.retorno >= 0 ? "+" : "") + b.retorno + "%")); c.appendChild(big);
+    [["Capital inicial", money(b.capital)], ["Valor hoy", money(b.valor)], ["Ganado/perdido ya cerrado", sign(b.realizado)], ["Posiciones abiertas", b.abiertas], ["Días corriendo", b.dias], ...b.detalle]
+      .forEach(([k, v]) => { const r = el("div", "row"); r.appendChild(el("span", "", k)); r.appendChild(el("span", "", String(v))); c.appendChild(r); });
+    if (b.perfil && /^https:\/\//.test(b.perfil)) { const a = el("a", "", "Ver trader en Polymarket"); a.href = b.perfil; a.target = "_blank"; a.rel = "noopener"; const p = el("div", "mut"); p.style.marginTop = "8px"; p.appendChild(a); c.appendChild(p); }
+    g.appendChild(c);
+  });
+  dibujar(data.bots, hist);
+}
+
+function dibujar(bots, hist) {
+  const svg = $("chart"), W = svg.clientWidth || 600, H = 260, P = {l: 52, r: 12, t: 10, b: 26};
+  svg.replaceChildren(); $("leg").replaceChildren();
+  if (hist.length < 2) { const t = document.createElementNS("http://www.w3.org/2000/svg", "text"); t.setAttribute("x", 12); t.setAttribute("y", 30); t.setAttribute("fill", "#8b949e"); t.textContent = "El gráfico aparece después de unas horas de datos."; svg.appendChild(t); return; }
+  const ids = bots.map(b => b.id), cap = Object.fromEntries(bots.map(b => [b.id, b.capital]));
+  const pts = hist.map(h => ({t: h.t, v: Object.fromEntries(ids.map(id => [id, h.v[id] != null ? 100 * (h.v[id] - cap[id]) / cap[id] : null]))}));
+  const vals = pts.flatMap(p => ids.map(id => p.v[id]).filter(v => v != null));
+  let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals); if (hi - lo < 2) { hi += 1; lo -= 1; }
+  const t0 = pts[0].t, t1 = pts[pts.length - 1].t;
+  const x = t => P.l + (W - P.l - P.r) * (t - t0) / Math.max(1, t1 - t0), y = v => P.t + (H - P.t - P.b) * (hi - v) / (hi - lo);
+  const NS = "http://www.w3.org/2000/svg", mk = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); svg.appendChild(e); return e; };
+  for (let i = 0; i <= 4; i++) { const v = lo + (hi - lo) * i / 4; mk("line", {x1: P.l, x2: W - P.r, y1: y(v), y2: y(v), stroke: "#262d36"}); const t = mk("text", {x: P.l - 6, y: y(v) + 4, fill: "#8b949e", "font-size": 11, "text-anchor": "end"}); t.textContent = v.toFixed(1) + "%"; }
+  mk("line", {x1: P.l, x2: W - P.r, y1: y(0), y2: y(0), stroke: "#8b949e", "stroke-dasharray": "3 3"});
+  ids.forEach((id, i) => {
+    const d = pts.filter(p => p.v[id] != null).map((p, j) => (j ? "L" : "M") + x(p.t).toFixed(1) + " " + y(p.v[id]).toFixed(1)).join(" ");
+    mk("path", {d, fill: "none", stroke: COLORS[i % COLORS.length], "stroke-width": 2});
+    const lg = el("span"); const sw = el("i"); sw.style.background = COLORS[i % COLORS.length]; lg.appendChild(sw); lg.appendChild(document.createTextNode(bots[i].nombre)); $("leg").appendChild(lg);
+  });
+  const tip = $("tip");
+  svg.onmousemove = ev => { const r = svg.getBoundingClientRect(), mx = ev.clientX - r.left; let best = pts[0]; pts.forEach(p => { if (Math.abs(x(p.t) - mx) < Math.abs(x(best.t) - mx)) best = p; });
+    tip.replaceChildren(el("div", "", new Date(best.t * 1000).toLocaleString("es-CL")), ...ids.map((id, i) => el("div", "", bots[i].nombre + ": " + (best.v[id] == null ? "—" : best.v[id].toFixed(1) + "%"))));
+    tip.style.display = "block"; tip.style.left = Math.min(mx + 14, r.width - 220) + "px"; tip.style.top = "40px"; };
+  svg.onmouseleave = () => { tip.style.display = "none"; };
+}
+cargar().catch(e => { $("dec").replaceChildren(el("b", "", "No se pudieron cargar los datos todavía."), el("div", "mut", String(e))); });
+window.addEventListener("resize", () => cargar());
+setInterval(cargar, 5 * 60 * 1000);
+</script>
+</body>
+</html>
