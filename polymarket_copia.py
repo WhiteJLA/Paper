@@ -37,6 +37,7 @@ TRADERS = [
      "incluir": None, "excluir": None},
 ]
 MAX_SOBREPRECIO = 0.03
+MAX_ATRASO_SEG = 30 * 60   # si el bot no corrió a tiempo, no copiar trades viejos (no sería una copia real)
 PRECIO_MAX = 0.99
 COMISION = 0.02           # estimación conservadora de la comisión taker
 RESOLVER_CADA_SEG = 1800
@@ -144,6 +145,8 @@ def revisar_trader(t, s):
                 continue
             if not pasa_filtro(t, titulo):
                 saltar(s, "fuera de su especialidad"); continue
+            if ahora() - int(tr["timestamp"]) > MAX_ATRASO_SEG:
+                saltar(s, "bot no corrió a tiempo"); continue
             try:
                 ask, bid, minimo = libro(tok)
             except Exception:
