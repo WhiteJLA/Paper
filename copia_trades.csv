@@ -19,3 +19,7 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-15T20:24:24+00:00","clima","COMPRA","Will the highest temperature in Miami be between 72-73°F on December 16?","Yes","9","0.23","2.1114","él pagó 0.200"
 "2026-12-15T20:24:25+00:00","clima","COMPRA","Will the highest temperature in Wuhan be 3°C on December 17?","No","5.0","0.85","4.265","él pagó 0.821"
 "2026-12-15T20:24:25+00:00","clima","COMPRA","Will the highest temperature in Panama City be 34°C on December 17?","No","5.0","0.85","4.265","él pagó 0.820"
+"2026-12-16T23:15:16+00:00","jumpinglemon","COMPRA","Will 'Dr. Seuss' The Grinch' be the #2 global Netflix movie this week?","Yes","13","0.4","5.304","él pagó 0.393"
+"2026-12-16T23:15:16+00:00","jumpinglemon","COMPRA","Will 'The Hunger Games: Sunrise on the Reaping' gross at least $5.5M on its 5th weekend?","Yes","8","0.68","5.4912","él pagó 0.678"
+"2026-12-16T23:15:16+00:00","jumpinglemon","VENTA","Will 'The Hunger Games: Sunrise on the Reaping' gross at least $5.5M on its 5th weekend?","Yes","8","0.66","5.2256","resultado -0.27"
+"2026-12-16T23:15:16+00:00","clima","COMPRA","Will the highest temperature in Karachi be 28°C on December 18?","Yes","5.0","0.55","2.795","él pagó 0.530"

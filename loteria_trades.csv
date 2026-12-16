@@ -159,3 +159,15 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-16T16:28:48,PIERDE,"Will Hegseth sign the Pentagon memo to halt Ukraine support by December 15, 2026",Yes,9.0,0.0,0.0,resultado -0.05
 2026-12-16T16:28:48,PIERDE,Will Vladimir Putin attend the G20 Summit?,Yes,40.0,0.0,0.0,resultado -0.20
 2026-12-16T16:28:52,PIERDE,"Will Elon Musk post 200-219 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-16T23:09:23,LLENADA,Will UMich Consumer Sentiment be between 50.0 and 52.9 in December?,Yes,5.7,0.005,0.0286,
+2026-12-16T23:09:28,LLENADA,Will Takahiro Migimatsu win the 2026 Miyazaki gubernatorial election?,Yes,55.8,0.005,0.2792,
+2026-12-16T23:10:29,LLENADA,Alexandria Ocasio-Cortez Democratic nomination odds leader on December 31?,Yes,9.4,0.005,0.0468,
+2026-12-16T23:10:30,LLENADA,Sergio Massa Argentina presidential odds leader on December 31?,Yes,15.0,0.005,0.075,
+2026-12-16T23:10:32,LLENADA,Another candidate is the Argentina presidential odds leader on December 31?,Yes,5.0,0.005,0.025,
+2026-12-16T23:12:28,LLENADA,Democratic 2028 presidential odds dip to 60% by December 31?,Yes,43.0,0.005,0.215,
+2026-12-16T23:13:01,LLENADA,"Will Waymo launch in Portland, OR by December 31 2026?",Yes,12.1,0.005,0.0607,
+2026-12-16T23:13:10,LLENADA, Iran agrees to end enrichment of uranium by December 31?,Yes,8.0,0.005,0.0401,
+2026-12-16T23:13:22,LLENADA,Will Donald Trump post 160-179 Truth Social posts from December 11 to December 1,Yes,100,0.005,0.5,
+2026-12-16T23:13:24,LLENADA,"Will Elon Musk post 540-559 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-16T23:15:02,PIERDE,"Will Elon Musk post 165-189 tweets from December 14 to December 16, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-16T23:15:03,PIERDE,"Will Elon Musk post 220-239 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
