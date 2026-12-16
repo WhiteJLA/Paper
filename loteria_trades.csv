@@ -124,3 +124,23 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-15T20:23:55,PIERDE,"Will Elon Musk post 440-459 tweets from December 8 to December 15, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-15T20:23:56,PIERDE,"Will Meta have the best AI model on December 15, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-15T20:23:57,PIERDE,"Will Elon Musk post <40 tweets from December 14 to December 16, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-16T05:52:12,LLENADA,Will the ECB announce a 50+ bps decrease at the December 2026 meeting?,Yes,100,0.005,0.5,
+2026-12-16T05:52:14,LLENADA,Will the Central Bank of Colombia increase the monetary policy interest rate by ,Yes,5.0,0.005,0.0252,
+2026-12-16T05:52:17,LLENADA,"Will Elon Musk post 240-259 tweets from December 11 to December 18, 2026?",Yes,100,0.005,0.5,
+2026-12-16T05:52:19,LLENADA,NYSE marketwide circuit breaker by December 18?,Yes,100,0.005,0.5,
+2026-12-16T05:52:20,LLENADA,"Will Anthropic be added to the Nasdaq-100 by December 18, 2026?",Yes,100,0.005,0.5,
+2026-12-16T05:52:22,LLENADA,Will Branimir Nestorović win the second-most votes in the first round of the 202,Yes,100,0.005,0.5,
+2026-12-16T05:52:24,LLENADA,Will Dušan Komazec win the second-most votes in the first round of the 2026 Serb,Yes,100,0.005,0.5,
+2026-12-16T05:52:32,LLENADA,Will OpenAI have the highest IPO Market Cap 2026?,Yes,4.0,0.005,0.0198,
+2026-12-16T05:52:34,LLENADA,Will the official USD to ARS exchange rate be between 1500.00 and 1549.99 at the,Yes,25.0,0.005,0.125,
+2026-12-16T05:53:23,LLENADA,Will Richard Grenell be the leader of Venezuela end of 2026?,Yes,100,0.005,0.5,
+2026-12-16T05:53:39,LLENADA,Will the official USD to ARS exchange rate be between 1450.00 and 1499.99 at the,Yes,84.1,0.005,0.4207,
+2026-12-16T05:54:42,LLENADA,Will Amazon’s market capitalization be at least $4.50T at the end of 2026?,Yes,3.1,0.005,0.0155,
+2026-12-16T05:55:13,LLENADA,Will Trump pardon Elizabeth Holmes before 2027?,Yes,23.5,0.005,0.1174,
+2026-12-16T05:56:03,LLENADA,"Will Trump create a tariff dividend by December 31, 2026?",Yes,5.5,0.005,0.0272,
+2026-12-16T05:56:25,LLENADA,Will Mistral be the first company to have an AI model hit 1550 on Chatbot Arena ,Yes,100,0.005,0.5,
+2026-12-16T05:59:07,VENTA,Jean-Luc Mélenchon French presidential odds runner-up on December 31?,Yes,14.9,0.05,0.7425,ganancia +0.67
+2026-12-16T05:59:14,PIERDE,"Will MiniMax have the best AI model on December 15, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-16T05:59:14,PIERDE,"Will Anthropic have the best AI model on December 15, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-16T05:59:18,PIERDE,"Will Elon Musk post 160-179 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-16T05:59:19,PIERDE,"Will Elon Musk post 180-199 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
