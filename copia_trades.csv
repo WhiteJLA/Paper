@@ -23,3 +23,6 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-16T23:15:16+00:00","jumpinglemon","COMPRA","Will 'The Hunger Games: Sunrise on the Reaping' gross at least $5.5M on its 5th weekend?","Yes","8","0.68","5.4912","él pagó 0.678"
 "2026-12-16T23:15:16+00:00","jumpinglemon","VENTA","Will 'The Hunger Games: Sunrise on the Reaping' gross at least $5.5M on its 5th weekend?","Yes","8","0.66","5.2256","resultado -0.27"
 "2026-12-16T23:15:16+00:00","clima","COMPRA","Will the highest temperature in Karachi be 28°C on December 18?","Yes","5.0","0.55","2.795","él pagó 0.530"
+"2026-12-17T03:26:15+00:00","clima","COMPRA","Will the highest temperature in Los Angeles be between 74-75°F on December 18?","No","5.0","0.84","4.216","él pagó 0.830"
+"2026-12-17T03:26:17+00:00","clima","PIERDE","Will the highest temperature in Paris be 9°C on December 16?","Yes","25","0.0","0.0","resultado -2.04"
+"2026-12-17T03:26:19+00:00","clima","GANA","Will the highest temperature in London be 14°C on December 16?","No","5.0","1.0","5.0","resultado +0.69"

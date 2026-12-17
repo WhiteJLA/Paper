@@ -171,3 +171,7 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-16T23:13:24,LLENADA,"Will Elon Musk post 540-559 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
 2026-12-16T23:15:02,PIERDE,"Will Elon Musk post 165-189 tweets from December 14 to December 16, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-16T23:15:03,PIERDE,"Will Elon Musk post 220-239 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-17T03:21:58,LLENADA,Israeli Knesset election annulled?,Yes,100,0.005,0.5,
+2026-12-17T03:23:13,LLENADA,"Will Elon Musk post 180-199 tweets from December 15 to December 22, 2026?",Yes,100,0.005,0.5,
+2026-12-17T03:23:14,LLENADA,"Will OpenRouter process between 925T and 975T tokens Nov 30 to Dec 27, 2026?",Yes,100,0.005,0.5,
+2026-12-17T03:23:59,LLENADA,Will Donald Trump post 120-139 Truth Social posts from December 11 to December 1,Yes,22.0,0.005,0.1102,
