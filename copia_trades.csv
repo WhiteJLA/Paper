@@ -26,3 +26,7 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-17T03:26:15+00:00","clima","COMPRA","Will the highest temperature in Los Angeles be between 74-75°F on December 18?","No","5.0","0.84","4.216","él pagó 0.830"
 "2026-12-17T03:26:17+00:00","clima","PIERDE","Will the highest temperature in Paris be 9°C on December 16?","Yes","25","0.0","0.0","resultado -2.04"
 "2026-12-17T03:26:19+00:00","clima","GANA","Will the highest temperature in London be 14°C on December 16?","No","5.0","1.0","5.0","resultado +0.69"
+"2026-12-17T10:13:58+00:00","clima","COMPRA","Will the highest temperature in San Francisco be between 54°F and 55°F on December 19?","Yes","25","0.08","2.04","él pagó 0.200"
+"2026-12-17T10:13:58+00:00","clima","COMPRA","Will the highest temperature in San Francisco be between 56°F and 57°F on December 19?","Yes","12","0.17","2.0808","él pagó 0.260"
+"2026-12-17T10:13:59+00:00","clima","PIERDE","Will the highest temperature in Miami be between 68-69°F on December 16?","Yes","10","0.0","0.0","resultado -2.24"
+"2026-12-17T10:14:01+00:00","clima","GANA","Will the highest temperature in Miami be between 72-73°F on December 16?","Yes","9","1.0","9.0","resultado +6.89"
