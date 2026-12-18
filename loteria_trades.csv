@@ -257,3 +257,31 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-18T16:57:54,PIERDE,Will the Bank of Russia announce a 50+ bps increase at the December 2026 meeting,Yes,5.0,0.0,0.0,resultado -0.03
 2026-12-18T16:58:04,PIERDE,Will the Bank of Russia announce a 25 bps decrease at the December 2026 meeting?,Yes,100,0.0,0.0,resultado -0.50
 2026-12-18T16:58:15,PIERDE,"Will Anthropic be added to the Nasdaq-100 by December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:52:31,LLENADA,Will the Fed’s upper bound reach 5.0% or higher before 2027?,Yes,100,0.005,0.5,
+2026-12-18T20:53:42,LLENADA,"U.S. agrees to a new trade deal with ""Canada"" before 2027?",Yes,88.0,0.005,0.44,
+2026-12-18T20:53:55,LLENADA,Anduril Industries IPO before 2027?,Yes,100,0.005,0.5,
+2026-12-18T20:54:59,LLENADA,"Will Elon Musk post 200-219 tweets from December 15 to December 22, 2026?",Yes,100,0.005,0.5,
+2026-12-18T20:55:08,LLENADA,"Will Elon Musk post 140-159 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-18T20:56:09,VENTA,Will the Central Bank of Colombia increase the monetary policy interest rate by ,Yes,2.5,0.05,0.1259,ganancia +0.11
+2026-12-18T20:57:37,PIERDE,Will the Central Bank of Colombia decrease the monetary policy interest rate by ,Yes,21.5,0.0,0.0,resultado -0.11
+2026-12-18T20:57:37,PIERDE,Will the Central Bank of Colombia decrease the monetary policy interest rate by ,Yes,51.5,0.0,0.0,resultado -0.26
+2026-12-18T20:57:38,PIERDE,"Will Elon Musk post 500-519 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:38,PIERDE,"Will Elon Musk post 520-539 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:38,PIERDE,"Will Elon Musk post 540-559 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:38,PIERDE,"Will Elon Musk post 560-579 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:39,PIERDE,"Will Elon Musk post 580+ tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:46,PIERDE,"Will Donald Trump post 200+ Truth Social posts from December 11 to December 18, ",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:46,PIERDE,"Will Elon Musk post 460-479 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:47,PIERDE,"Will Elon Musk post 480-499 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:52,PIERDE,Will Donald Trump post 140-159 Truth Social posts from December 11 to December 1,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:52,PIERDE,"Will Elon Musk post 440-459 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:55,PIERDE,"Will Elon Musk post 120-139 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:57:56,PIERDE,Will the Central Bank of Colombia increase the monetary policy interest rate by ,Yes,2.5,0.0,0.0,resultado -0.01
+2026-12-18T20:57:59,PIERDE,"Will Elon Musk post 420-439 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:58:02,PIERDE,Will UMich Consumer Sentiment be between 50.0 and 52.9 in December?,Yes,5.7,0.0,0.0,resultado -0.03
+2026-12-18T20:58:04,PIERDE,Will Donald Trump post 160-179 Truth Social posts from December 11 to December 1,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:58:05,PIERDE,Will Donald Trump post 120-139 Truth Social posts from December 11 to December 1,Yes,22.0,0.0,0.0,resultado -0.11
+2026-12-18T20:58:07,PIERDE,"Will Elon Musk post 400-419 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:58:10,PIERDE,Will Donald Trump post 100-119 Truth Social posts from December 11 to December 1,Yes,11.1,0.0,0.0,resultado -0.06
+2026-12-18T20:58:10,PIERDE,Will Donald Trump post 180-199 Truth Social posts from December 11 to December 1,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T20:58:15,PIERDE,"Will Elon Musk post <40 tweets from December 17 to December 19, 2026?",Yes,100,0.0,0.0,resultado -0.50
