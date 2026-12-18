@@ -246,3 +246,14 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-18T11:12:36,LLENADA,Will Saudi Arabia recognize Israel by December 31?,Yes,100,0.005,0.5,
 2026-12-18T11:13:35,LLENADA,"Will Elon Musk post 240+ tweets from December 17 to December 19, 2026?",Yes,100,0.005,0.5,
 2026-12-18T11:15:51,PIERDE,"Will Elon Musk post 100-119 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T16:50:59,LLENADA,Will the Fed’s upper bound reach 5.5% or higher before 2027?,Yes,49.6,0.005,0.248,
+2026-12-18T16:51:44,LLENADA,Kamala Harris Democratic nomination odds leader on December 31?,Yes,62.0,0.005,0.31,
+2026-12-18T16:51:44,LLENADA,Pete Buttigieg Democratic nomination odds leader on December 31?,Yes,99.0,0.005,0.495,
+2026-12-18T16:51:45,LLENADA,Josh Shapiro Democratic nomination odds leader on December 31?,Yes,94.0,0.005,0.47,
+2026-12-18T16:51:46,LLENADA,Gavin Newsom Democratic nomination odds leader on December 31?,Yes,99.0,0.005,0.495,
+2026-12-18T16:52:16,LLENADA,Will Nvidia’s market capitalization be at least $6.50T at the end of 2026?,Yes,100,0.005,0.5,
+2026-12-18T16:54:03,LLENADA,Will FISA Section 702 reauthorization become law this year?,Yes,0.8,0.005,0.004,
+2026-12-18T16:57:54,PIERDE,Will the Bank of Russia announce a 50+ bps decrease at the December 2026 meeting,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T16:57:54,PIERDE,Will the Bank of Russia announce a 50+ bps increase at the December 2026 meeting,Yes,5.0,0.0,0.0,resultado -0.03
+2026-12-18T16:58:04,PIERDE,Will the Bank of Russia announce a 25 bps decrease at the December 2026 meeting?,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T16:58:15,PIERDE,"Will Anthropic be added to the Nasdaq-100 by December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50
