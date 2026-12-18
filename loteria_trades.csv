@@ -211,3 +211,13 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-17T20:53:21,LLENADA,Will the average Ornn H200 rental price in December 2026 be above $8.00?,Yes,17.8,0.005,0.089,
 2026-12-17T20:53:38,LLENADA,Israel and Lebanon normalize relations before 2027?,Yes,5.0,0.005,0.0251,
 2026-12-17T20:55:41,VENTA,Bank of Mexico increases interest rates by 25 bps after December 2026 meeting?,Yes,2.5,0.05,0.125,ganancia +0.11
+2026-12-17T23:57:59,LLENADA,Will Micron Q1 adjusted gross margin be between 82.5% and 85%?,Yes,100,0.005,0.5,
+2026-12-17T23:58:04,LLENADA,Will Pete Hegseth be the leader of Venezuela end of 2026?,Yes,100,0.005,0.5,
+2026-12-17T23:58:10,LLENADA,Will the Fed’s lower bound reach 3.25% or lower before 2027?,Yes,100,0.005,0.5,
+2026-12-17T23:58:35,LLENADA,Will Vladimir Padrino López be the leader of Venezuela end of 2026?,Yes,100,0.005,0.5,
+2026-12-17T23:58:45,LLENADA,Will the Fed’s upper bound reach 5.25% or higher before 2027?,Yes,5.0,0.005,0.025,
+2026-12-18T00:00:04,LLENADA,Iran nuclear test before 2027?,Yes,100,0.005,0.5,
+2026-12-18T00:01:02,LLENADA,Will Nemanja Šarović win the most votes in the first round of the 2026 Serbian p,Yes,21.1,0.005,0.1053,
+2026-12-18T00:01:31,LLENADA,"Will Canada become a European Union Association Member by December 31, 2026?",Yes,8.0,0.005,0.04,
+2026-12-18T00:03:50,PIERDE,Bank of Mexico increases interest rates by 25 bps after December 2026 meeting?,Yes,2.5,0.0,0.0,resultado -0.01
+2026-12-18T00:04:28,PIERDE,Will Micron Q1 adjusted gross margin be between 82.5% and 85%?,Yes,100,0.0,0.0,resultado -0.50
