@@ -221,3 +221,15 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-18T00:01:31,LLENADA,"Will Canada become a European Union Association Member by December 31, 2026?",Yes,8.0,0.005,0.04,
 2026-12-18T00:03:50,PIERDE,Bank of Mexico increases interest rates by 25 bps after December 2026 meeting?,Yes,2.5,0.0,0.0,resultado -0.01
 2026-12-18T00:04:28,PIERDE,Will Micron Q1 adjusted gross margin be between 82.5% and 85%?,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T05:03:35,LLENADA,Will the official USD to ARS exchange rate be 2000.00 or higher at the end of De,Yes,2.0,0.005,0.01,
+2026-12-18T05:07:03,LLENADA,"Will Elon Musk post 165-189 tweets from December 17 to December 19, 2026?",Yes,100,0.005,0.5,
+2026-12-18T05:07:05,LLENADA,"Will Elon Musk post 500-519 tweets from December 18 to December 25, 2026?",Yes,10.0,0.005,0.0499,
+2026-12-18T05:07:05,LLENADA,"Will Elon Musk post <40 tweets from December 17 to December 19, 2026?",Yes,100,0.005,0.5,
+2026-12-18T05:07:08,LLENADA,"Will Elon Musk post 215-239 tweets from December 17 to December 19, 2026?",Yes,100,0.005,0.5,
+2026-12-18T05:07:09,LLENADA,"Will Elon Musk post 560-579 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-18T05:07:09,LLENADA,"Will Elon Musk post 580+ tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-18T05:09:15,PIERDE,Bank of Japan decreases interest rates by 25 bps after the December 2026 meeting,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T05:09:15,PIERDE,No change in Bank of Japan’s interest rates after the December 2026 meeting?,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T05:09:16,PIERDE,Bank of Japan decreases interest rates by 50+ bps after the December 2026 meetin,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T05:09:16,PIERDE,Bank of Japan increases interest rates by 50+ bps after the December 2026 meetin,Yes,100,0.0,0.0,resultado -0.50
+2026-12-18T05:09:47,PIERDE,"Will Elon Musk post 260-279 tweets from December 11 to December 18, 2026?",Yes,100,0.0,0.0,resultado -0.50

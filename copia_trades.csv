@@ -42,3 +42,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-17T20:58:38+00:00","clima","GANA","Will the highest temperature in Lucknow be 21°C on December 17?","No","5.0","1.0","5.0","resultado +1.03"
 "2026-12-17T20:58:38+00:00","clima","GANA","Will the highest temperature in Lucknow be 20°C on December 17?","No","5.0","1.0","5.0","resultado +1.76"
 "2026-12-18T00:04:30+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 14°C on December 19?","No","5.0","0.54","2.746","él pagó 0.520"
+"2026-12-18T05:09:57+00:00","clima","PIERDE","Will the highest temperature in London be 10°C on December 17?","Yes","5.0","0.0","0.0","resultado -2.19"
