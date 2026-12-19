@@ -57,3 +57,8 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-19T19:29:13+00:00","clima","COMPRA","Will the highest temperature in Karachi be 28°C on December 21?","Yes","5.0","0.4","2.04","él pagó 0.370"
 "2026-12-19T19:29:13+00:00","clima","COMPRA","Will the highest temperature in Shenzhen be 16°C on December 21?","No","5.0","0.88","4.412","él pagó 0.890"
 "2026-12-19T19:29:15+00:00","clima","PIERDE","Will the highest temperature in Karachi be 29°C on December 19?","Yes","8","0.0","0.0","resultado -2.20"
+"2026-12-19T22:31:02+00:00","clima","COMPRA","Will the highest temperature in Guangzhou be 14°C on December 21?","Yes","8","0.28","2.2848","él pagó 0.280"
+"2026-12-19T22:31:02+00:00","clima","COMPRA","Will the highest temperature in Guangzhou be 16°C on December 21?","No","5.0","0.83","4.167","él pagó 0.800"
+"2026-12-19T22:31:02+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 17°C on December 21?","Yes","5.0","0.6","3.04","él pagó 0.600"
+"2026-12-19T22:31:02+00:00","clima","COMPRA","Will the highest temperature in London be 8°C on December 21?","No","5.0","0.8","4.02","él pagó 0.780"
+"2026-12-19T22:31:04+00:00","clima","GANA","Will the highest temperature in Istanbul be 14°C on December 19?","No","5.0","1.0","5.0","resultado +2.25"
