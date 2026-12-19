@@ -289,3 +289,10 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-19T00:01:35,LLENADA,"Will Elon Musk post 240-259 tweets from December 15 to December 22, 2026?",Yes,100,0.005,0.5,
 2026-12-19T00:01:38,LLENADA,"Will Elon Musk post 520-539 tweets from December 18 to December 25, 2026?",Yes,40.0,0.005,0.2,
 2026-12-19T00:04:42,PIERDE,"Will Elon Musk post 140-159 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-19T04:57:38,LLENADA,Waymo IPO before 2027?,Yes,6.9,0.005,0.0347,
+2026-12-19T04:59:13,LLENADA,"Will Elon Musk post 200-219 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-19T04:59:20,LLENADA,"Will the next Claude Opus model (5.6+) be released on December 20, 2026?",Yes,84.8,0.005,0.424,
+2026-12-19T04:59:20,LLENADA,"Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026?",Yes,100,0.005,0.5,
+2026-12-19T04:59:21,LLENADA,"Will Elon Musk post 100-119 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-19T05:02:18,PIERDE,"Will Elon Musk post 160-179 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-19T05:02:25,PIERDE,"Will Trump's approval rating be at least 39.0 on December 18, 2026?",Yes,10.0,0.0,0.0,resultado -0.05
