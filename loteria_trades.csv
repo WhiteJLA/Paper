@@ -314,3 +314,10 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-19T15:42:06,LLENADA,"Trump declassifies new UFO files by December 20, 2026?",Yes,80.0,0.005,0.4,
 2026-12-19T15:42:07,LLENADA,Will Donald Trump post 160-179 Truth Social posts from December 15 to December 2,Yes,100,0.005,0.5,
 2026-12-19T15:44:00,VENTA,Will OpenAI’s valuation be between $1.30T and $1.45T at the end of December 2026,Yes,30.0,0.05,1.4983,ganancia +1.35
+2026-12-19T19:23:44,LLENADA,Will Apple’s market capitalization be less than $3.50T at the end of 2026?,Yes,9.4,0.005,0.047,
+2026-12-19T19:24:07,LLENADA,"Benjamin Netanyahu announced resignation or removal by December 31, 2026?",Yes,100,0.005,0.5,
+2026-12-19T19:28:47,PIERDE,"Will Elon Musk post 180-199 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-19T19:28:49,PIERDE,"Will Elon Musk post 190-214 tweets from December 17 to December 19, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-19T19:28:56,PIERDE,"Will Elon Musk post 165-189 tweets from December 17 to December 19, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-19T19:28:56,PIERDE,"Will Elon Musk post 215-239 tweets from December 17 to December 19, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-19T19:29:01,PIERDE,"Will Elon Musk post 240+ tweets from December 17 to December 19, 2026?",Yes,100,0.0,0.0,resultado -0.50
