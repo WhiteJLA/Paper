@@ -296,3 +296,7 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-19T04:59:21,LLENADA,"Will Elon Musk post 100-119 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
 2026-12-19T05:02:18,PIERDE,"Will Elon Musk post 160-179 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-19T05:02:25,PIERDE,"Will Trump's approval rating be at least 39.0 on December 18, 2026?",Yes,10.0,0.0,0.0,resultado -0.05
+2026-12-19T10:38:56,LLENADA,Glenn Youngkin Republican nomination odds runner-up on December 31?,Yes,100,0.005,0.5,
+2026-12-19T10:38:57,LLENADA,Tucker Carlson Republican nomination odds runner-up on December 31?,Yes,100,0.005,0.5,
+2026-12-19T10:41:24,LLENADA,Will Donald Trump post 180-199 Truth Social posts from December 15 to December 2,Yes,100,0.005,0.5,
+2026-12-19T10:43:49,PIERDE,NYSE marketwide circuit breaker by December 18?,Yes,100,0.0,0.0,resultado -0.50
