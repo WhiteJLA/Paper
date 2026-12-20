@@ -334,3 +334,8 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-20T01:26:55,LLENADA,"Will Elon Musk post 240+ tweets from December 19 to December 21, 2026?",Yes,100,0.005,0.5,
 2026-12-20T01:26:56,LLENADA,"Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
 2026-12-20T01:30:15,PIERDE,"Will Donald Trump post 20-39 Truth Social posts from December 15 to December 22,",Yes,100,0.0,0.0,resultado -0.50
+2026-12-20T07:00:54,LLENADA,Will the Fed’s lower bound reach 1.75% or lower before 2027?,Yes,1.0,0.005,0.005,
+2026-12-20T07:03:20,LLENADA,Will Hassan Rouhani be head of state in Iran end of 2026?,Yes,0.1,0.005,0.0004,
+2026-12-20T07:03:33,LLENADA,Ukraine joins NATO before 2027?,Yes,100,0.005,0.5,
+2026-12-20T07:04:38,LLENADA,"Will Elon Musk post 165-189 tweets from December 19 to December 21, 2026?",Yes,21.1,0.005,0.1054,
+2026-12-20T07:08:24,PIERDE,"Will Elon Musk post 200-219 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
