@@ -69,3 +69,5 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-20T13:19:10+00:00","clima","VENTA","Will the highest temperature in Karachi be 28°C on December 21?","Yes","5.0","0.3","1.47","resultado -0.57"
 "2026-12-20T13:19:12+00:00","clima","PIERDE","Will the highest temperature in San Francisco be between 54°F and 55°F on December 19?","Yes","25","0.0","0.0","resultado -2.04"
 "2026-12-20T13:19:13+00:00","clima","PIERDE","Will the highest temperature in San Francisco be between 56°F and 57°F on December 19?","Yes","12","0.0","0.0","resultado -2.08"
+"2026-12-20T17:58:08+00:00","clima","COMPRA","Will the highest temperature in Dallas be between 70°F and 71°F on December 22?","Yes","7","0.33","2.3562","él pagó 0.320"
+"2026-12-20T17:58:10+00:00","clima","GANA","Will the highest temperature in Seoul (Incheon) be 2°C on December 20?","No","5.0","1.0","5.0","resultado +2.60"
