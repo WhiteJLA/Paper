@@ -62,3 +62,6 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-19T22:31:02+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 17°C on December 21?","Yes","5.0","0.6","3.04","él pagó 0.600"
 "2026-12-19T22:31:02+00:00","clima","COMPRA","Will the highest temperature in London be 8°C on December 21?","No","5.0","0.8","4.02","él pagó 0.780"
 "2026-12-19T22:31:04+00:00","clima","GANA","Will the highest temperature in Istanbul be 14°C on December 19?","No","5.0","1.0","5.0","resultado +2.25"
+"2026-12-20T01:30:19+00:00","clima","COMPRA","Will the highest temperature in Milan be 10°C on December 21?","Yes","8","0.27","2.2032","él pagó 0.270"
+"2026-12-20T01:30:20+00:00","clima","COMPRA","Will the highest temperature in Buenos Aires be 30°C on December 21?","No","5.0","0.86","4.314","él pagó 0.850"
+"2026-12-20T01:30:22+00:00","clima","GANA","Will the highest temperature in Tel Aviv be 20°C on December 19?","No","5.0","1.0","5.0","resultado +0.94"
