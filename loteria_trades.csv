@@ -365,3 +365,11 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-21T05:20:28,LLENADA,"Will Elon Musk post 460-479 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
 2026-12-21T05:20:38,LLENADA,"Will Donald Trump post 20-39 Truth Social posts from December 18 to December 25,",Yes,100,0.005,0.5,
 2026-12-21T05:20:40,LLENADA,"Will the next Claude Opus model (5.6+) be released on December 26, 2026?",Yes,0.6,0.005,0.0031,
+2026-12-21T13:14:13,LLENADA,Trump meets with Mojtaba Khamenei by December 31?,Yes,100,0.005,0.5,
+2026-12-21T13:14:57,LLENADA,"Will the next Claude Opus model (5.6+) be released on December 27, 2026?",Yes,100,0.005,0.5,
+2026-12-21T13:18:29,PIERDE,Will the Fear & Greed Index be between 66 and 75 on December 18?,Yes,87.2,0.0,0.0,resultado -0.44
+2026-12-21T13:18:55,PIERDE,"Will Elon Musk post 240-259 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-21T13:18:56,PIERDE,"Will the next Claude Opus model (5.6+) be released on December 20, 2026?",Yes,84.8,0.0,0.0,resultado -0.42
+2026-12-21T13:18:57,PIERDE,"Will Elon Musk post 100-119 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-21T13:19:01,PIERDE,"Trump declassifies new UFO files by December 20, 2026?",Yes,80.0,0.0,0.0,resultado -0.40
+2026-12-21T13:19:13,PIERDE,"Will Donald Trump post 20-39 Truth Social posts from December 18 to December 25,",Yes,100,0.0,0.0,resultado -0.50

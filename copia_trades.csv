@@ -76,3 +76,7 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-21T05:24:56+00:00","clima","COMPRA","Will the highest temperature in Tokyo be 12°C on December 23?","No","5.0","0.65","3.285","él pagó 0.630"
 "2026-12-21T05:24:57+00:00","clima","COMPRA","Will the highest temperature in Panama City be 33°C on December 22?","No","5.0","0.57","2.893","él pagó 0.544"
 "2026-12-21T05:24:57+00:00","clima","COMPRA","Will the highest temperature in Tokyo be 11°C on December 23?","Yes","6","0.34","2.0808","él pagó 0.320"
+"2026-12-21T13:19:15+00:00","clima","VENTA","Will the highest temperature in Dallas be between 70°F and 71°F on December 22?","Yes","0.22","0.19","0.041","resultado -0.03"
+"2026-12-21T13:19:15+00:00","clima","VENTA","Will the highest temperature in Dallas be between 70°F and 71°F on December 22?","Yes","0.88","0.19","0.1639","resultado -0.13"
+"2026-12-21T13:19:15+00:00","clima","COMPRA","Will the highest temperature in Chengdu be 13°C on December 23?","Yes","8","0.27","2.2032","él pagó 0.260"
+"2026-12-21T13:19:16+00:00","clima","COMPRA","Will the highest temperature in Houston be between 70°F and 71°F on December 23?","Yes","6","0.37","2.2644","él pagó 0.360"
