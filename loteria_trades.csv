@@ -360,3 +360,8 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-20T20:57:11,PIERDE,"Will Elon Musk post 80-99 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-21T00:00:53,LLENADA,"Will Elon Musk post 420-439 tweets from December 15 to December 22, 2026?",Yes,100,0.005,0.5,
 2026-12-21T00:01:10,LLENADA,"Will Elon Musk post 160-179 tweets from December 22 to December 29, 2026?",Yes,83.2,0.005,0.416,
+2026-12-21T05:19:40,LLENADA,Will Miroslav Aleksić win the most votes in the first round of the 2026 Serbian ,Yes,100,0.005,0.5,
+2026-12-21T05:20:26,LLENADA,"Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026?",Yes,100,0.005,0.5,
+2026-12-21T05:20:28,LLENADA,"Will Elon Musk post 460-479 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-21T05:20:38,LLENADA,"Will Donald Trump post 20-39 Truth Social posts from December 18 to December 25,",Yes,100,0.005,0.5,
+2026-12-21T05:20:40,LLENADA,"Will the next Claude Opus model (5.6+) be released on December 26, 2026?",Yes,0.6,0.005,0.0031,
