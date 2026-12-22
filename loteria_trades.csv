@@ -398,3 +398,29 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-22T17:30:47,LLENADA,Ron DeSantis Republican nomination odds runner-up on December 31?,Yes,4.0,0.005,0.0199,
 2026-12-22T17:31:12,LLENADA,Will Alphabet’s market capitalization be between $4.00T and $4.50T at the end of,Yes,16.2,0.005,0.0808,
 2026-12-22T17:33:07,LLENADA,"Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-22T22:23:15,LLENADA,Will the 10-year Treasury yield dip below 3.5% before 2027?,Yes,4.8,0.005,0.0241,
+2026-12-22T22:23:23,LLENADA,Will the Fed’s lower bound reach 2.5% or lower before 2027?,Yes,10.0,0.005,0.05,
+2026-12-22T22:24:11,LLENADA,Will a European country take military action on Iran by December 31?,Yes,100,0.005,0.5,
+2026-12-22T22:25:09,LLENADA,Jerome Powell in jail before 2027?,Yes,15.2,0.005,0.076,
+2026-12-22T22:25:56,LLENADA,"Will Russia capture all of Kostyantynivka by December 31, 2026?",Yes,100,0.005,0.5,
+2026-12-22T22:26:43,LLENADA,"Will Elon Musk post 180-199 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-22T22:30:27,VENTA,"Will Elon Musk post 460-479 tweets from December 18 to December 25, 2026?",Yes,50.0,0.05,2.5,ganancia +2.25
+2026-12-22T22:30:46,VENTA,"Will Elon Musk post 190-214 tweets from December 21 to December 23, 2026?",Yes,50.0,0.05,2.5,ganancia +2.25
+2026-12-22T22:30:51,PIERDE,"Will Elon Musk post 540-559 tweets from December 15 to December 22, 2026?",Yes,60.0,0.0,0.0,resultado -0.30
+2026-12-22T22:30:51,PIERDE,"Will Elon Musk post 560-579 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:30:59,PIERDE,"Will Elon Musk post 580+ tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:05,PIERDE,"Will Elon Musk post 520-539 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:13,PIERDE,"Will Elon Musk post 500-519 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:19,PIERDE,"Will Elon Musk post 480-499 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:21,PIERDE,"Will Elon Musk post 460-479 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:34,PIERDE,"Will Elon Musk post 200-219 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:35,PIERDE,Will Donald Trump post 180-199 Truth Social posts from December 15 to December 2,Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:39,PIERDE,Will Donald Trump post 160-179 Truth Social posts from December 15 to December 2,Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:40,PIERDE,"Will Elon Musk post 180-199 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:41,PIERDE,"Will Elon Musk post 220-239 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:45,PIERDE,"Will Elon Musk post 440-459 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:45,PIERDE,"Will Donald Trump post 200+ Truth Social posts from December 15 to December 22, ",Yes,36.0,0.0,0.0,resultado -0.18
+2026-12-22T22:31:47,PIERDE,Will Donald Trump post 140-159 Truth Social posts from December 15 to December 2,Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:47,PIERDE,"Will Elon Musk post 420-439 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:48,PIERDE,"Will Elon Musk post 400-419 tweets from December 15 to December 22, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-22T22:31:52,PIERDE,"Will Elon Musk post 40-64 tweets from December 21 to December 23, 2026?",Yes,100,0.0,0.0,resultado -0.50
