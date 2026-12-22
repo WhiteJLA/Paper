@@ -91,3 +91,5 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-22T10:09:37+00:00","clima","COMPRA","Will the highest temperature in Taipei be 27°C on December 23?","Yes","7","0.3","2.142","él pagó 0.280"
 "2026-12-22T10:09:39+00:00","clima","GANA","Will the highest temperature in Buenos Aires be 30°C on December 21?","No","5.0","1.0","5.0","resultado +0.69"
 "2026-12-22T10:09:39+00:00","clima","PIERDE","Will the highest temperature in Denver be between 66°F and 67°F on December 21?","Yes","7.15","0.0","0.0","resultado -1.90"
+"2026-12-22T17:37:32+00:00","clima","VENTA","Will the highest temperature in Tokyo be 11°C on December 23?","Yes","0.15","0.18","0.0272","resultado -0.03"
+"2026-12-22T17:37:33+00:00","jumpinglemon","PIERDE","Will 18+ ships transit the Strait of Hormuz week of December 14?","No","50","0.0","0.0","resultado -5.10"
