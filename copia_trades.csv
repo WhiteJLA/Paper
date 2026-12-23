@@ -100,3 +100,8 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-23T09:22:11+00:00","clima","PIERDE","Will the highest temperature in Dallas be between 70°F and 71°F on December 22?","Yes","5.9","0.0","0.0","resultado -1.99"
 "2026-12-23T09:22:12+00:00","clima","PIERDE","Will the highest temperature in Panama City be 33°C on December 22?","No","5.0","0.0","0.0","resultado -2.89"
 "2026-12-23T09:22:12+00:00","clima","GANA","Will the highest temperature in Panama City be 33°C on December 22?","Yes","5.0","1.0","5.0","resultado +2.40"
+"2026-12-23T16:54:36+00:00","jumpinglemon","COMPRA","Will 300+ ships transit the Suez Canal week of December 21?","No","25","0.2","5.1","él pagó 0.179"
+"2026-12-23T16:54:38+00:00","clima","GANA","Will the highest temperature in Tokyo be 12°C on December 23?","No","5.0","1.0","5.0","resultado +1.71"
+"2026-12-23T16:54:38+00:00","clima","PIERDE","Will the highest temperature in Tokyo be 11°C on December 23?","Yes","4.18","0.0","0.0","resultado -1.45"
+"2026-12-23T16:54:38+00:00","clima","GANA","Will the highest temperature in Chengdu be 13°C on December 23?","Yes","8","1.0","8.0","resultado +5.80"
+"2026-12-23T16:54:39+00:00","clima","GANA","Will the highest temperature in Taipei be 27°C on December 23?","Yes","7","1.0","7.0","resultado +4.86"
