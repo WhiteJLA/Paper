@@ -96,3 +96,7 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-22T22:31:57+00:00","clima","VENTA","Will the highest temperature in Tokyo be 11°C on December 23?","Yes","1.67","0.25","0.408","resultado -0.17"
 "2026-12-22T22:31:57+00:00","jumpinglemon","PIERDE","Will 'Dr. Seuss' The Grinch' be the #2 global Netflix movie this week?","Yes","13","0.0","0.0","resultado -5.30"
 "2026-12-23T03:01:03+00:00","jumpinglemon","COMPRA","Will Trump veto the chip export bill?","No","10","0.51","5.198","él pagó 0.497"
+"2026-12-23T09:22:10+00:00","clima","COMPRA","Will the highest temperature in Dallas be between 44°F and 45°F on December 24?","Yes","11","0.199","2.2328","él pagó 0.177"
+"2026-12-23T09:22:11+00:00","clima","PIERDE","Will the highest temperature in Dallas be between 70°F and 71°F on December 22?","Yes","5.9","0.0","0.0","resultado -1.99"
+"2026-12-23T09:22:12+00:00","clima","PIERDE","Will the highest temperature in Panama City be 33°C on December 22?","No","5.0","0.0","0.0","resultado -2.89"
+"2026-12-23T09:22:12+00:00","clima","GANA","Will the highest temperature in Panama City be 33°C on December 22?","Yes","5.0","1.0","5.0","resultado +2.40"

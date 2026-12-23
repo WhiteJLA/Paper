@@ -428,3 +428,15 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-23T02:55:36,LLENADA,"Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026?",Yes,88.3,0.005,0.4414,
 2026-12-23T02:55:37,LLENADA,"Will Elon Musk post 300-319 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
 2026-12-23T03:00:57,PIERDE,"Will Elon Musk post 240-259 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-23T09:16:01,LLENADA,Will the average Ornn B200 rental price in December 2026 be above $9.60?,Yes,100,0.005,0.5,
+2026-12-23T09:17:02,LLENADA,Will SB Energy's market cap be between $70B and $80B at market close on IPO day?,Yes,67.3,0.005,0.3364,
+2026-12-23T09:17:24,LLENADA,Will the Fear & Greed Index be 76 or above on December 24?,Yes,90.0,0.005,0.45,
+2026-12-23T09:17:34,LLENADA,"Will Donald Trump post 40-59 Truth Social posts from December 18 to December 25,",Yes,100,0.005,0.5,
+2026-12-23T09:17:38,LLENADA,"Will Elon Musk post 215-239 tweets from December 24 to December 26, 2026?",Yes,23.0,0.005,0.115,
+2026-12-23T09:17:38,LLENADA,"Will Elon Musk post 240+ tweets from December 24 to December 26, 2026?",Yes,23.0,0.005,0.115,
+2026-12-23T09:17:40,LLENADA,"Will Elon Musk post 120-139 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-23T09:17:40,LLENADA,"Will Elon Musk post 200-219 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-23T09:17:41,LLENADA,"Will Elon Musk post 220-239 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-23T09:17:41,LLENADA,"Will Elon Musk post 240-259 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-23T09:22:03,PIERDE,"Will Elon Musk post 260-279 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-23T09:22:07,PIERDE,"Will Donald Trump post 40-59 Truth Social posts from December 18 to December 25,",Yes,100,0.0,0.0,resultado -0.50
