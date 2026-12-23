@@ -444,3 +444,19 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-23T16:45:52,LLENADA,Will Xi Jinping purge Ding Xuexiang in 2026?,Yes,5.0,0.005,0.025,
 2026-12-23T16:48:09,LLENADA,"Will Elon Musk post 100-119 tweets from December 22 to December 29, 2026?",Yes,60.0,0.005,0.3,
 2026-12-23T16:54:26,PIERDE,Will Core PCE MoM be 0.4% in November?,Yes,100,0.0,0.0,resultado -0.50
+2026-12-23T21:38:53,LLENADA,Will the Fed’s lower bound reach 2.0% or lower before 2027?,Yes,5.0,0.005,0.025,
+2026-12-23T21:38:57,LLENADA,Will the 10-year Treasury yield dip below 4.3% before 2027?,Yes,27.1,0.005,0.1353,
+2026-12-23T21:39:07,LLENADA,Will the 10-year Treasury yield dip below 1.0% before 2027?,Yes,100,0.005,0.5,
+2026-12-23T21:39:46,LLENADA,"Will Palmer Luckey attend a US x Iran diplomatic meeting by December 31, 2026?",Yes,2.0,0.005,0.0098,
+2026-12-23T21:40:05,LLENADA,Will OpenAI acquire Pinterest in 2026?,Yes,10.0,0.005,0.05,
+2026-12-23T21:40:09,LLENADA,"Will Louisiana enact a data center moratorium by December 31, 2026?",Yes,29.6,0.005,0.1482,
+2026-12-23T21:40:15,LLENADA,Will Tom Brady announce a presidential run before 2027?,Yes,100,0.005,0.5,
+2026-12-23T21:40:37,LLENADA,Will Tim Walz announce a Presidential run before 2027?,Yes,100,0.005,0.5,
+2026-12-23T21:41:04,LLENADA,Will Kim Kardashian announce a Presidential run before 2027?,Yes,100,0.005,0.5,
+2026-12-23T21:41:19,LLENADA,Zelenskyy out as Ukraine president by end of 2026?,Yes,100,0.005,0.5,
+2026-12-23T21:41:31,LLENADA,"Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-23T21:41:33,LLENADA,"Will Elon Musk post 260-279 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-23T21:45:41,PIERDE,"Will Elon Musk post 190-214 tweets from December 21 to December 23, 2026?",Yes,50.0,0.0,0.0,resultado -0.25
+2026-12-23T21:45:41,PIERDE,"Will Elon Musk post 215-239 tweets from December 21 to December 23, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-23T21:45:41,PIERDE,"Will Elon Musk post 240+ tweets from December 21 to December 23, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-23T21:45:44,PIERDE,"Will Elon Musk post 280-299 tweets from December 18 to December 25, 2026?",Yes,88.3,0.0,0.0,resultado -0.44

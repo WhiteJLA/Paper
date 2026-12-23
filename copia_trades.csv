@@ -105,3 +105,6 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-23T16:54:38+00:00","clima","PIERDE","Will the highest temperature in Tokyo be 11°C on December 23?","Yes","4.18","0.0","0.0","resultado -1.45"
 "2026-12-23T16:54:38+00:00","clima","GANA","Will the highest temperature in Chengdu be 13°C on December 23?","Yes","8","1.0","8.0","resultado +5.80"
 "2026-12-23T16:54:39+00:00","clima","GANA","Will the highest temperature in Taipei be 27°C on December 23?","Yes","7","1.0","7.0","resultado +4.86"
+"2026-12-23T21:45:51+00:00","jumpinglemon","COMPRA","Will Sabrina Carpenter appear in a 2027 Big Game commercial?","No","7","0.73","5.1478","él pagó 0.730"
+"2026-12-23T21:45:52+00:00","clima","COMPRA","Will the highest temperature in Seoul (Incheon) be 3°C on December 25?","Yes","5.0","0.65","3.285","él pagó 0.627"
+"2026-12-23T21:45:52+00:00","clima","COMPRA","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","9","0.24","2.2032","él pagó 0.220"
