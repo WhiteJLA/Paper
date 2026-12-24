@@ -113,3 +113,6 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-24T02:08:40+00:00","clima","VENTA","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","0.27","0.27","0.0705","resultado +0.01"
 "2026-12-24T02:08:40+00:00","clima","VENTA","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","0.09","0.27","0.024","resultado +0.00"
 "2026-12-24T02:08:40+00:00","clima","COMPRA","Will the highest temperature in Panama City be 34°C on December 24?","Yes","7","0.3","2.142","él pagó 0.280"
+"2026-12-24T08:53:10+00:00","clima","COMPRA","Will the highest temperature in Singapore be 31°C on December 26?","No","5.0","0.9","4.51","él pagó 0.872"
+"2026-12-24T08:53:11+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 8°C on December 26?","No","5.0","0.55","2.795","él pagó 0.580"
+"2026-12-24T08:53:11+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 9°C on December 26?","Yes","5.0","0.52","2.648","él pagó 0.500"

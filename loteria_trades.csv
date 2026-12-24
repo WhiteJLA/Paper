@@ -468,3 +468,9 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-24T02:01:19,LLENADA,"U.S. agrees to a new trade deal with ""Brazil"" before 2027?",Yes,17.8,0.005,0.0891,
 2026-12-24T02:06:09,VENTA,Will the 10-year Treasury yield dip below 4.2% before 2027?,Yes,8.0,0.05,0.4,ganancia +0.36
 2026-12-24T02:07:20,VENTA,Will the 10-year Treasury yield dip below 4.3% before 2027?,Yes,13.5,0.05,0.6768,ganancia +0.61
+2026-12-24T08:42:23,LLENADA,Will the 5-year Treasury yield dip below 4.00% before 2027?,Yes,99.9,0.005,0.4996,
+2026-12-24T08:42:58,LLENADA,UAE x Qatar sever diplomatic relations in 2026?,Yes,100,0.005,0.5,
+2026-12-24T08:44:53,LLENADA,Will USD be between 3.5M and 4.0M Iranian rials on December 31?,Yes,100,0.005,0.5,
+2026-12-24T08:45:59,LLENADA,Will Donald Trump post 180-199 Truth Social posts from December 18 to December 2,Yes,40.1,0.005,0.2007,
+2026-12-24T08:52:56,PIERDE,"Will Elon Musk post 300-319 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-24T08:53:00,PIERDE,"Will Elon Musk post 100-119 tweets from December 22 to December 29, 2026?",Yes,60.0,0.0,0.0,resultado -0.30
