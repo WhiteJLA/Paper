@@ -116,3 +116,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-24T08:53:10+00:00","clima","COMPRA","Will the highest temperature in Singapore be 31°C on December 26?","No","5.0","0.9","4.51","él pagó 0.872"
 "2026-12-24T08:53:11+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 8°C on December 26?","No","5.0","0.55","2.795","él pagó 0.580"
 "2026-12-24T08:53:11+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 9°C on December 26?","Yes","5.0","0.52","2.648","él pagó 0.500"
+"2026-12-24T16:07:36+00:00","clima","COMPRA","Will the highest temperature in Taipei be 22°C on December 25?","Yes","286","0.007","2.042","él pagó 0.033"
