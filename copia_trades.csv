@@ -108,3 +108,8 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-23T21:45:51+00:00","jumpinglemon","COMPRA","Will Sabrina Carpenter appear in a 2027 Big Game commercial?","No","7","0.73","5.1478","él pagó 0.730"
 "2026-12-23T21:45:52+00:00","clima","COMPRA","Will the highest temperature in Seoul (Incheon) be 3°C on December 25?","Yes","5.0","0.65","3.285","él pagó 0.627"
 "2026-12-23T21:45:52+00:00","clima","COMPRA","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","9","0.24","2.2032","él pagó 0.220"
+"2026-12-24T02:08:39+00:00","clima","VENTA","Will the highest temperature in Dallas be between 44°F and 45°F on December 24?","Yes","2.97","0.321","0.9358","resultado +0.33"
+"2026-12-24T02:08:39+00:00","clima","VENTA","Will the highest temperature in Dallas be between 44°F and 45°F on December 24?","Yes","2.14","0.321","0.6743","resultado +0.24"
+"2026-12-24T02:08:40+00:00","clima","VENTA","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","0.27","0.27","0.0705","resultado +0.01"
+"2026-12-24T02:08:40+00:00","clima","VENTA","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","0.09","0.27","0.024","resultado +0.00"
+"2026-12-24T02:08:40+00:00","clima","COMPRA","Will the highest temperature in Panama City be 34°C on December 24?","Yes","7","0.3","2.142","él pagó 0.280"
