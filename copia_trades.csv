@@ -117,3 +117,5 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-24T08:53:11+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 8°C on December 26?","No","5.0","0.55","2.795","él pagó 0.580"
 "2026-12-24T08:53:11+00:00","clima","COMPRA","Will the highest temperature in Istanbul be 9°C on December 26?","Yes","5.0","0.52","2.648","él pagó 0.500"
 "2026-12-24T16:07:36+00:00","clima","COMPRA","Will the highest temperature in Taipei be 22°C on December 25?","Yes","286","0.007","2.042","él pagó 0.033"
+"2026-12-24T21:24:36+00:00","jumpinglemon","VENTA","Will Trump veto the chip export bill?","No","10","0.93","9.286","resultado +4.09"
+"2026-12-24T21:24:38+00:00","clima","PIERDE","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","8.64","0.0","0.0","resultado -2.12"
