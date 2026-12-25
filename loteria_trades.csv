@@ -497,3 +497,6 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-25T01:29:32,LLENADA,"Will Trump's approval rating be between 37.0 and 37.4 on December 25, 2026?",Yes,100,0.005,0.5,
 2026-12-25T01:29:35,LLENADA,"Will Elon Musk post 560-579 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
 2026-12-25T01:34:29,PIERDE,"Will Elon Musk post 140-159 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T08:02:09,LLENADA,Iran blockade lifted before Iran-Oman Hormuz agreement?,Yes,100,0.005,0.5,
+2026-12-25T08:09:01,PIERDE,"Will Elon Musk post 160-179 tweets from December 22 to December 29, 2026?",Yes,83.2,0.0,0.0,resultado -0.42
+2026-12-25T08:09:19,PIERDE,"Will Elon Musk post <40 tweets from December 24 to December 26, 2026?",Yes,100,0.0,0.0,resultado -0.50

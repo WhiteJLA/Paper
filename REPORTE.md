@@ -1,14 +1,14 @@
 # Lotería Polymarket (paper trading)
 
 ```
-=== Lotería paper: 11.0 días | 25-12 01:34 UTC ===
-Valor total:  $137.85  (-62.15 vs $200)
-  caja $83.27 (reservado en órdenes $82.50) | posiciones a precio de hoy $54.59
-  órdenes puestas: 165 | llenadas: 359 | vendidas a 5¢: 9 | canceladas: 89
-  posiciones abiertas: 229 | ganadas 0 / perdidas 130 | realizado -49.42
+=== Lotería paper: 11.3 días | 25-12 08:09 UTC ===
+Valor total:  $134.48  (-65.52 vs $200)
+  caja $82.77 (reservado en órdenes $80.50) | posiciones a precio de hoy $51.71
+  órdenes puestas: 161 | llenadas: 360 | vendidas a 5¢: 9 | canceladas: 93
+  posiciones abiertas: 228 | ganadas 0 / perdidas 132 | realizado -50.34
 Ojo: sigue siendo lotería. Las ventas a 5¢ suavizan, pero los premios grandes son pocos.
 ```
 
-**Métrica clave:** 9 de 359 fichas llenadas se vendieron a 5¢ (3%). En el backtest fue ~50%.
+**Métrica clave:** 9 de 360 fichas llenadas se vendieron a 5¢ (2%). En el backtest fue ~50%.
 
 Últimos movimientos: ver `loteria_trades.csv`.
