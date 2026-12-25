@@ -500,3 +500,14 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-25T08:02:09,LLENADA,Iran blockade lifted before Iran-Oman Hormuz agreement?,Yes,100,0.005,0.5,
 2026-12-25T08:09:01,PIERDE,"Will Elon Musk post 160-179 tweets from December 22 to December 29, 2026?",Yes,83.2,0.0,0.0,resultado -0.42
 2026-12-25T08:09:19,PIERDE,"Will Elon Musk post <40 tweets from December 24 to December 26, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T15:39:01,LLENADA,"Will Donald Trump attend a US x Iran diplomatic meeting by December 31, 2026?",Yes,2.0,0.005,0.01,
+2026-12-25T15:39:10,LLENADA,"Will Mohammed bin Salman attend a US x Iran diplomatic meeting by December 31, 2",Yes,41.0,0.005,0.205,
+2026-12-25T15:40:34,LLENADA,"Will Elon Musk post 165-189 tweets from December 24 to December 26, 2026?",Yes,100,0.005,0.5,
+2026-12-25T15:40:39,LLENADA,"Will Elon Musk post 520-539 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-25T15:40:40,LLENADA,"Will Elon Musk post 580+ tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-25T15:40:43,LLENADA,Will the 10-year Treasury yield dip below 4.7% before 2027?,Yes,35.6,0.005,0.1782,
+2026-12-25T15:44:42,PIERDE,"Will Santa deliver fewer than 8,000,000,000 gifts for Christmas 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T15:44:43,PIERDE,"Will Santa deliver between 8,000,000,000 and 8,100,000,000 gifts for Christmas 2",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T15:44:43,PIERDE,"Will Santa deliver between 8,100,000,000 and 8,200,000,000 gifts for Christmas 2",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T15:44:43,PIERDE,"Will Santa deliver between 8,400,000,000 and 8,500,000,000 gifts for Christmas 2",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T15:44:44,PIERDE,"Will Santa deliver 8,500,000,000 or more gifts for Christmas 2026?",Yes,100,0.0,0.0,resultado -0.50

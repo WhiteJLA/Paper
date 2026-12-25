@@ -121,3 +121,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-24T21:24:38+00:00","clima","PIERDE","Will the highest temperature in Guangzhou be 20°C on December 24?","Yes","8.64","0.0","0.0","resultado -2.12"
 "2026-12-25T08:09:22+00:00","clima","GANA","Will the highest temperature in Dallas be between 44°F and 45°F on December 24?","Yes","5.88","1.0","5.8819","resultado +4.69"
 "2026-12-25T08:09:22+00:00","clima","GANA","Will the highest temperature in Panama City be 34°C on December 24?","Yes","7","1.0","7.0","resultado +4.86"
+"2026-12-25T15:45:53+00:00","clima","GANA","Will the highest temperature in Seoul (Incheon) be 3°C on December 25?","Yes","5.0","1.0","5.0","resultado +1.71"
