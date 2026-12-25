@@ -511,3 +511,13 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-25T15:44:43,PIERDE,"Will Santa deliver between 8,100,000,000 and 8,200,000,000 gifts for Christmas 2",Yes,100,0.0,0.0,resultado -0.50
 2026-12-25T15:44:43,PIERDE,"Will Santa deliver between 8,400,000,000 and 8,500,000,000 gifts for Christmas 2",Yes,100,0.0,0.0,resultado -0.50
 2026-12-25T15:44:44,PIERDE,"Will Santa deliver 8,500,000,000 or more gifts for Christmas 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T20:57:42,LLENADA,White House press briefing room decommissioned by December 31?,Yes,86.1,0.005,0.4307,
+2026-12-25T21:04:13,PIERDE,"Will Elon Musk post 540-559 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T21:04:22,PIERDE,"Will Elon Musk post 500-519 tweets from December 18 to December 25, 2026?",Yes,10.0,0.0,0.0,resultado -0.05
+2026-12-25T21:04:22,PIERDE,"Will Elon Musk post 560-579 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T21:04:22,PIERDE,"Will Elon Musk post 580+ tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T21:04:29,PIERDE,"Will Elon Musk post 520-539 tweets from December 18 to December 25, 2026?",Yes,40.0,0.0,0.0,resultado -0.20
+2026-12-25T21:04:37,PIERDE,"Will Elon Musk post 480-499 tweets from December 18 to December 25, 2026?",Yes,80.0,0.0,0.0,resultado -0.40
+2026-12-25T21:04:41,PIERDE,"Will Elon Musk post 460-479 tweets from December 18 to December 25, 2026?",Yes,50.0,0.0,0.0,resultado -0.25
+2026-12-25T21:04:46,PIERDE,"Will Elon Musk post 180-199 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T21:04:56,PIERDE,Will Donald Trump post 180-199 Truth Social posts from December 18 to December 2,Yes,40.1,0.0,0.0,resultado -0.20
