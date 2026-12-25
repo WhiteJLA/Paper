@@ -489,3 +489,11 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-24T16:01:34,LLENADA,"Will Elon Musk post 540-559 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
 2026-12-24T21:24:22,PIERDE,"Will Elon Musk post 120-139 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-24T21:24:27,PIERDE,"Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-25T01:27:33,LLENADA,Will the Fed’s lower bound reach 1.0% or lower before 2027?,Yes,10.0,0.005,0.05,
+2026-12-25T01:28:18,LLENADA,Sinaloa Gov. Ruben Rocha arrested by December 31?,Yes,58.0,0.005,0.2901,
+2026-12-25T01:29:11,LLENADA,"Will Clarence Thomas announce his retirement by December 31, 2026?",Yes,100,0.005,0.5,
+2026-12-25T01:29:27,LLENADA,"Will Elon Musk post 190-214 tweets from December 24 to December 26, 2026?",Yes,100,0.005,0.5,
+2026-12-25T01:29:28,LLENADA,"Will Elon Musk post <40 tweets from December 24 to December 26, 2026?",Yes,100,0.005,0.5,
+2026-12-25T01:29:32,LLENADA,"Will Trump's approval rating be between 37.0 and 37.4 on December 25, 2026?",Yes,100,0.005,0.5,
+2026-12-25T01:29:35,LLENADA,"Will Elon Musk post 560-579 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-25T01:34:29,PIERDE,"Will Elon Musk post 140-159 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
