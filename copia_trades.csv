@@ -144,3 +144,6 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-26T19:06:13+00:00","clima","VENTA","Will the highest temperature in Dallas be between 60°F and 61°F on December 27?","Yes","0.66","0.23","0.1478","resultado -0.03"
 "2026-12-26T19:06:14+00:00","clima","GANA","Will the highest temperature in Singapore be 31°C on December 26?","No","5.0","1.0","5.0","resultado +0.49"
 "2026-12-26T19:06:15+00:00","clima","PIERDE","Will the highest temperature in Beijing be -1°C on December 26?","Yes","5.0","0.0","0.0","resultado -2.29"
+"2026-12-26T22:50:20+00:00","clima","COMPRA","Will the highest temperature in Beijing be 4°C on December 28?","No","5.0","0.67","3.383","él pagó 0.650"
+"2026-12-26T22:50:21+00:00","clima","PIERDE","Will the highest temperature in Istanbul be 8°C on December 26?","No","5.0","0.0","0.0","resultado -2.79"
+"2026-12-26T22:50:21+00:00","clima","PIERDE","Will the highest temperature in Istanbul be 9°C on December 26?","Yes","4.95","0.0","0.0","resultado -2.62"
