@@ -129,3 +129,5 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-26T01:13:51+00:00","clima","COMPRA","Will the highest temperature in Beijing be -1°C on December 26?","Yes","5.0","0.45","2.295","él pagó 0.424"
 "2026-12-26T07:19:21+00:00","clima","VENTA","Will the highest temperature in Chicago be between 44°F and 45°F on December 27?","Yes","5.0","0.41","2.009","resultado -0.18"
 "2026-12-26T07:19:21+00:00","clima","COMPRA","Will the highest temperature in London be 12°C on December 26?","Yes","9","0.233","2.1389","él pagó 0.241"
+"2026-12-26T14:26:29+00:00","clima","COMPRA","Will the highest temperature in Mexico City be 21°C on December 28?","No","5.0","0.76","3.824","él pagó 0.750"
+"2026-12-26T14:26:30+00:00","clima","COMPRA","Will the highest temperature in Dallas be between 60°F and 61°F on December 27?","Yes","8","0.26","2.1216","él pagó 0.230"

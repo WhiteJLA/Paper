@@ -531,3 +531,9 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-26T07:13:02,LLENADA,Will the 10-year Treasury yield hit 5.4% before 2027?,Yes,58.4,0.005,0.292,
 2026-12-26T07:13:19,LLENADA,"Will Elon Musk post 280-299 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
 2026-12-26T07:19:00,PIERDE,"Will Elon Musk post 200-219 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-26T14:17:24,LLENADA,Will Timothy Busfield be the #1 searched actor on Google this year?,Yes,90.0,0.005,0.45,
+2026-12-26T14:17:25,LLENADA,Will Noah Schnapp be the #1 searched actor on Google this year?,Yes,90.0,0.005,0.45,
+2026-12-26T14:19:19,LLENADA,"Will Elon Musk post 500-519 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-26T14:19:22,LLENADA,Will Donald Trump post 180-199 Truth Social posts from December 22 to December 2,Yes,100,0.005,0.5,
+2026-12-26T14:19:30,LLENADA,Will OpenRouter process between 240T and 250T tokens the week of December 21?,Yes,25.0,0.005,0.125,
+2026-12-26T14:26:08,PIERDE,"Will Elon Musk post 220-239 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
