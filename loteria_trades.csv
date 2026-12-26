@@ -521,3 +521,7 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-25T21:04:41,PIERDE,"Will Elon Musk post 460-479 tweets from December 18 to December 25, 2026?",Yes,50.0,0.0,0.0,resultado -0.25
 2026-12-25T21:04:46,PIERDE,"Will Elon Musk post 180-199 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-25T21:04:56,PIERDE,Will Donald Trump post 180-199 Truth Social posts from December 18 to December 2,Yes,40.1,0.0,0.0,resultado -0.20
+2026-12-26T01:05:25,LLENADA,Lee Jae-myung arrested before 2027?,Yes,100,0.005,0.5,
+2026-12-26T01:06:54,LLENADA,"Will Elon Musk post 300-319 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-26T01:07:00,LLENADA,Will the official USD to ARS exchange rate be between 1800.00 and 1899.99 at the,Yes,26.0,0.005,0.13,
+2026-12-26T01:13:46,PIERDE,"Will Trump's approval rating be between 37.0 and 37.4 on December 25, 2026?",Yes,100,0.0,0.0,resultado -0.50
