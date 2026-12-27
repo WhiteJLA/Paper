@@ -149,3 +149,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-26T22:50:21+00:00","clima","PIERDE","Will the highest temperature in Istanbul be 9°C on December 26?","Yes","4.95","0.0","0.0","resultado -2.62"
 "2026-12-27T02:09:57+00:00","clima","COMPRA","Will the highest temperature in Helsinki be 7°C on December 27?","No","80","0.025","2.04","él pagó 0.741"
 "2026-12-27T02:09:58+00:00","clima","PIERDE","Will the highest temperature in London be 12°C on December 26?","Yes","9","0.0","0.0","resultado -2.14"
+"2026-12-27T08:45:47+00:00","clima","COMPRA","Will the highest temperature in Lucknow be 22°C on December 29?","No","5.0","0.76","3.824","él pagó 0.730"

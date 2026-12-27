@@ -544,3 +544,7 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-26T22:50:01,PIERDE,"Will Elon Musk post 240+ tweets from December 24 to December 26, 2026?",Yes,23.0,0.0,0.0,resultado -0.12
 2026-12-26T22:50:12,PIERDE,"Will Elon Musk post 190-214 tweets from December 24 to December 26, 2026?",Yes,100,0.0,0.0,resultado -0.50
 2026-12-26T22:50:14,PIERDE,"Will Elon Musk post 165-189 tweets from December 24 to December 26, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-27T08:39:47,LLENADA,Will Anne Hathaway be the #1 searched actor on Google this year?,Yes,10.0,0.005,0.05,
+2026-12-27T08:40:50,LLENADA,"Will Elon Musk post 480-499 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
+2026-12-27T08:45:30,PIERDE,"Will Elon Musk post 240-259 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-27T08:45:46,PIERDE,Will there be exactly 1 Codex weekly usage limit reset in the week of December 2,Yes,100,0.0,0.0,resultado -0.50
