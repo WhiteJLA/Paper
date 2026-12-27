@@ -151,3 +151,7 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-27T02:09:58+00:00","clima","PIERDE","Will the highest temperature in London be 12°C on December 26?","Yes","9","0.0","0.0","resultado -2.14"
 "2026-12-27T08:45:47+00:00","clima","COMPRA","Will the highest temperature in Lucknow be 22°C on December 29?","No","5.0","0.76","3.824","él pagó 0.730"
 "2026-12-27T15:54:24+00:00","clima","COMPRA","Will the highest temperature in Milan be 10°C on December 28?","Yes","10","0.22","2.244","él pagó 0.200"
+"2026-12-27T20:20:59+00:00","jumpinglemon","COMPRA","Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026","Yes","313","0.016","5.1082","él pagó 0.002"
+"2026-12-27T20:20:59+00:00","clima","VENTA","Will the highest temperature in Milan be 10°C on December 28?","Yes","1.96","0.22","0.4224","resultado -0.02"
+"2026-12-27T20:21:00+00:00","clima","VENTA","Will the highest temperature in Milan be 10°C on December 28?","Yes","4.56","0.22","0.984","resultado -0.04"
+"2026-12-27T20:21:00+00:00","clima","COMPRA","Will the highest temperature in Atlanta be between 50°F and 51°F on December 29?","No","5.0","0.69","3.481","él pagó 0.660"
