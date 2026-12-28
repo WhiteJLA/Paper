@@ -561,3 +561,23 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2026-12-28T00:01:32,LLENADA,"Will Newt Gingrich attend a US x Iran diplomatic meeting by December 31, 2026?",Yes,100,0.005,0.5,
 2026-12-28T00:03:01,LLENADA,"Will Elon Musk post 440-459 tweets from December 22 to December 29, 2026?",Yes,100,0.005,0.5,
 2026-12-28T00:09:45,PIERDE,"Will Elon Musk post 260-279 tweets from December 22 to December 29, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-28T06:00:02,LLENADA,Will 10 Fed rate cuts happen in 2026?,Yes,100,0.005,0.5,
+2026-12-28T06:00:04,LLENADA,Will the next UK parliament by-election be called by December 31?,Yes,30.0,0.005,0.15,
+2026-12-28T06:00:05,LLENADA,Will Juan Carlos Valencia Gonzalez be arrested in 2026?,Yes,40.0,0.005,0.2,
+2026-12-28T06:00:11,LLENADA,Will Trump recognize Somaliland before 2027?,Yes,40.0,0.005,0.2,
+2026-12-28T06:01:13,LLENADA,"Will Donald Trump post 200+ Truth Social posts from December 22 to December 29, ",Yes,100,0.005,0.5,
+2026-12-28T06:01:20,LLENADA,Will Donald Trump post 140-159 Truth Social posts from December 22 to December 2,Yes,100,0.005,0.5,
+2026-12-28T06:01:38,LLENADA,Will Badr bin Hamad Al Busaidi attend a US x Iran diplomatic meeting by December,Yes,100.0,0.005,0.5,
+2026-12-28T06:06:28,VENTA,Will Trump pardon Young Thug before 2027?,Yes,2.5,0.05,0.1261,ganancia +0.11
+2026-12-28T06:06:33,PIERDE,Will Radomir Saičić win the second-most votes in the first round of the 2026 Ser,Yes,70.6,0.0,0.0,resultado -0.35
+2026-12-28T06:06:44,PIERDE,Will Branimir Nestorović win the second-most votes in the first round of the 202,Yes,100,0.0,0.0,resultado -0.50
+2026-12-28T06:06:44,PIERDE,Will Dušan Komazec win the second-most votes in the first round of the 2026 Serb,Yes,100,0.0,0.0,resultado -0.50
+2026-12-28T06:06:47,PIERDE,Will Zorana Mihajlović win the second-most votes in the first round of the 2026 ,Yes,20.0,0.0,0.0,resultado -0.10
+2026-12-28T06:06:51,PIERDE,"Will OpenRouter process between 925T and 975T tokens Nov 30 to Dec 27, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-28T06:06:57,PIERDE,Will Nemanja Šarović win the most votes in the first round of the 2026 Serbian p,Yes,21.1,0.0,0.0,resultado -0.11
+2026-12-28T06:07:09,PIERDE,Will Nemanja Šarović win the second-most votes in the first round of the 2026 Se,Yes,31.6,0.0,0.0,resultado -0.16
+2026-12-28T06:07:10,PIERDE,Will Biljana Đorđević win the second-most votes in the first round of the 2026 S,Yes,80.0,0.0,0.0,resultado -0.40
+2026-12-28T06:07:12,PIERDE,"Will OpenRouter process less than 925T tokens Nov 30 to Dec 27, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2026-12-28T06:07:12,PIERDE,Will Miroslav Aleksić win the most votes in the first round of the 2026 Serbian ,Yes,100,0.0,0.0,resultado -0.50
+2026-12-28T06:07:33,PIERDE,Will OpenRouter process between 240T and 250T tokens the week of December 21?,Yes,25.0,0.0,0.0,resultado -0.12
+2026-12-28T06:07:35,PIERDE,"Will Elon Musk post <40 tweets from December 26 to December 28, 2026?",Yes,100,0.0,0.0,resultado -0.50
