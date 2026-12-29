@@ -169,3 +169,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-29T00:47:27+00:00","clima","PIERDE","Will the highest temperature in Milan be 10°C on December 28?","Yes","3.48","0.0","0.0","resultado -0.78"
 "2026-12-29T07:51:28+00:00","clima","COMPRA","Will the highest temperature in Atlanta be between 56°F and 57°F on December 31?","No","5.0","0.85","4.265","él pagó 0.855"
 "2026-12-29T07:51:29+00:00","clima","GANA","Will the highest temperature in Mexico City be 21°C on December 28?","No","5.0","1.0","5.0","resultado +1.18"
+"2026-12-29T16:08:03+00:00","jumpinglemon","PIERDE","Will 300+ ships transit the Suez Canal week of December 21?","No","25","0.0","0.0","resultado -5.10"
