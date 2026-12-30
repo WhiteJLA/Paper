@@ -180,3 +180,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-30T10:06:15+00:00","clima","GANA","Will the highest temperature in Atlanta be between 50°F and 51°F on December 29?","No","5.0","1.0","5.0","resultado +1.52"
 "2026-12-30T10:06:15+00:00","clima","PIERDE","Will the highest temperature in Toronto be 5°C on December 29?","No","5.0","0.0","0.0","resultado -3.92"
 "2026-12-30T10:06:15+00:00","clima","PIERDE","Will the highest temperature in Toronto be 4°C on December 29?","Yes","5.0","0.0","0.0","resultado -2.50"
+"2026-12-30T17:43:31+00:00","clima","GANA","Will the highest temperature in Wellington be 22°C on December 30?","No","5.0","1.0","5.0","resultado +1.37"
