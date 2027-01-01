@@ -184,3 +184,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-31T11:38:23+00:00","clima","COMPRA","Will the highest temperature in Shenzhen be 20°C on January 1?","No","5.0","0.72","3.628","él pagó 0.690"
 "2026-12-31T19:07:02+00:00","clima","COMPRA","Will the highest temperature in Toronto be 1°C on January 2?","No","5.0","0.68","3.432","él pagó 0.670"
 "2026-12-31T19:07:02+00:00","clima","COMPRA","Will the highest temperature in Atlanta be between 58°F and 59°F on January 2?","No","5.0","0.82","4.118","él pagó 0.800"
+"2027-01-01T00:23:40+00:00","clima","COMPRA","Will the highest temperature in Helsinki be 4°C on January 2?","No","5.0","0.6","3.04","él pagó 0.600"
