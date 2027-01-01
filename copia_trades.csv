@@ -185,3 +185,6 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2026-12-31T19:07:02+00:00","clima","COMPRA","Will the highest temperature in Toronto be 1°C on January 2?","No","5.0","0.68","3.432","él pagó 0.670"
 "2026-12-31T19:07:02+00:00","clima","COMPRA","Will the highest temperature in Atlanta be between 58°F and 59°F on January 2?","No","5.0","0.82","4.118","él pagó 0.800"
 "2027-01-01T00:23:40+00:00","clima","COMPRA","Will the highest temperature in Helsinki be 4°C on January 2?","No","5.0","0.6","3.04","él pagó 0.600"
+"2027-01-01T07:17:39+00:00","clima","COMPRA","Will the highest temperature in Munich be 8°C on January 2?","No","5.0","0.84","4.216","él pagó 0.810"
+"2027-01-01T07:17:40+00:00","clima","GANA","Will the highest temperature in Atlanta be between 56°F and 57°F on December 31?","No","5.0","1.0","5.0","resultado +0.74"
+"2027-01-01T07:17:41+00:00","clima","PIERDE","Will the highest temperature in Toronto be 5°C on December 31?","Yes","5.0","0.0","0.0","resultado -2.40"
