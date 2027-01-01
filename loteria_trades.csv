@@ -900,3 +900,83 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2027-01-01T07:17:31,PIERDE,"Will Donald Trump post 0-19 Truth Social posts from December 29 to January 5, 20",Yes,100,0.0,0.0,resultado -0.50
 2027-01-01T07:17:32,PIERDE,"Will Elon Musk post 100-119 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
 2027-01-01T07:17:32,PIERDE,"Will Elon Musk post 120-139 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:54:20,LLENADA,Will Trump's approval rating hit 50% in 2026?,Yes,100,0.005,0.5,
+2027-01-01T15:54:21,LLENADA,Will Trump's approval rating hit 44% in 2026?,Yes,100,0.005,0.5,
+2027-01-01T15:54:21,LLENADA,Will Trump's approval rating hit 46% in 2026?,Yes,100,0.005,0.5,
+2027-01-01T15:54:22,LLENADA,Will the Bank of Israel increase the Bank of Israel Interest Rate by 50+ bps at ,Yes,26.1,0.005,0.1304,
+2027-01-01T15:54:22,LLENADA,Will the Bank of Israel decrease the Bank of Israel Interest Rate by 50+ bps at ,Yes,26.1,0.005,0.1304,
+2027-01-01T15:54:31,LLENADA,"Will Elon Musk post 240-259 tweets from December 29 to January 5, 2027?",Yes,100,0.005,0.5,
+2027-01-01T15:54:32,LLENADA,"Will Elon Musk post 260-279 tweets from December 29 to January 5, 2027?",Yes,100,0.005,0.5,
+2027-01-01T15:54:34,LLENADA,Will Mexico’s 2026 Annual Inflation be between 5.00% and 5.49%?,Yes,24.9,0.005,0.1246,
+2027-01-01T15:54:36,LLENADA,"Will Elon Musk post 90-114 tweets from December 31 to January 2, 2027?",Yes,100,0.005,0.5,
+2027-01-01T15:54:38,LLENADA,Will Mexico’s 2026 Annual Inflation be between 3.00% and 3.49%?,Yes,24.9,0.005,0.1246,
+2027-01-01T15:56:34,VENTA,"Will Elon Musk post 460-479 tweets from December 29 to January 5, 2027?",Yes,50.0,0.05,2.5,ganancia +2.25
+2027-01-01T15:56:41,PIERDE,Will Israel strike 7 countries in 2026?,Yes,20.0,0.0,0.0,resultado -0.10
+2027-01-01T15:56:42,PIERDE,Will the US federal government take a stake in Taiwan Semiconductor Manufacturin,Yes,45.3,0.0,0.0,resultado -0.23
+2027-01-01T15:56:42,PIERDE,Will the NO FAKES Act become law this year?,Yes,6.8,0.0,0.0,resultado -0.03
+2027-01-01T15:56:43,PIERDE,Will OpenAI have the highest IPO Market Cap 2026?,Yes,4.0,0.0,0.0,resultado -0.02
+2027-01-01T15:56:43,PIERDE,Will Trump pardon Elizabeth Holmes before 2027?,Yes,23.5,0.0,0.0,resultado -0.12
+2027-01-01T15:56:43,PIERDE,"Will Trump create a tariff dividend by December 31, 2026?",Yes,5.5,0.0,0.0,resultado -0.03
+2027-01-01T15:56:43,PIERDE,Will Mistral be the first company to have an AI model hit 1550 on Chatbot Arena ,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:45,PIERDE,Will Revolut have the highest IPO Market Cap 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:46,PIERDE,Israel and Lebanon normalize relations before 2027?,Yes,5.0,0.0,0.0,resultado -0.03
+2027-01-01T15:56:46,PIERDE,Iran nuclear test before 2027?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:46,PIERDE,"Will Canada become a European Union Association Member by December 31, 2026?",Yes,8.0,0.0,0.0,resultado -0.04
+2027-01-01T15:56:46,PIERDE,Will Trump sell 1k-2.5k Gold Cards in 2026?,Yes,24.0,0.0,0.0,resultado -0.12
+2027-01-01T15:56:47,PIERDE,Will Trump sell 5k-10k Gold Cards in 2026?,Yes,39.0,0.0,0.0,resultado -0.19
+2027-01-01T15:56:47,PIERDE,Will Trump sell 2.5k-5k Gold Cards in 2026?,Yes,24.0,0.0,0.0,resultado -0.12
+2027-01-01T15:56:48,PIERDE,Will Trump sell 25k-100k Gold Cards in 2026?,Yes,24.0,0.0,0.0,resultado -0.12
+2027-01-01T15:56:48,PIERDE,Will Trump sell 101-1k Gold Cards in 2026?,Yes,39.0,0.0,0.0,resultado -0.19
+2027-01-01T15:56:48,PIERDE,Will Trump sell over 100k Gold Cards in 2026?,Yes,24.0,0.0,0.0,resultado -0.12
+2027-01-01T15:56:49,PIERDE,Will Saudi Arabia recognize Israel by December 31?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:49,PIERDE,Will FISA Section 702 reauthorization become law this year?,Yes,0.8,0.0,0.0,resultado -0.00
+2027-01-01T15:56:49,PIERDE,"U.S. agrees to a new trade deal with ""Canada"" before 2027?",Yes,88.0,0.0,0.0,resultado -0.44
+2027-01-01T15:56:50,PIERDE,Lindsay Clancy convicted of manslaughter in 2026?,Yes,8.0,0.0,0.0,resultado -0.04
+2027-01-01T15:56:50,PIERDE,"Max Miller out as US Rep by December 31, 2026?",Yes,16.4,0.0,0.0,resultado -0.08
+2027-01-01T15:56:50,PIERDE,"Will there be 4 or more US aircraft carriers in CENTCOM on December 31, 2026?",Yes,40.0,0.0,0.0,resultado -0.20
+2027-01-01T15:56:50,PIERDE,Will the WHO declare a PHEIC for plague by December 31?,Yes,20.0,0.0,0.0,resultado -0.10
+2027-01-01T15:56:51,PIERDE,"Benjamin Netanyahu announced resignation or removal by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:51,PIERDE,Ukraine joins NATO before 2027?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:52,PIERDE,Will Kraken have the highest IPO Market Cap 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:52,PIERDE,Will a European country take military action on Iran by December 31?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:53,PIERDE,Jerome Powell in jail before 2027?,Yes,15.2,0.0,0.0,resultado -0.08
+2027-01-01T15:56:53,PIERDE,"Will Russia capture all of Kostyantynivka by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:53,PIERDE,Will SB Energy's market cap be between $70B and $80B at market close on IPO day?,Yes,67.3,0.0,0.0,resultado -0.34
+2027-01-01T15:56:54,PIERDE,"Will Louisiana enact a data center moratorium by December 31, 2026?",Yes,29.6,0.0,0.0,resultado -0.15
+2027-01-01T15:56:54,PIERDE,Zelenskyy out as Ukraine president by end of 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:54,PIERDE,"U.S. agrees to a new trade deal with ""Brazil"" before 2027?",Yes,17.8,0.0,0.0,resultado -0.09
+2027-01-01T15:56:55,PIERDE,Will Trump sell 10k-25k Gold Cards in 2026?,Yes,10.0,0.0,0.0,resultado -0.05
+2027-01-01T15:56:56,PIERDE,Sinaloa Gov. Ruben Rocha arrested by December 31?,Yes,58.0,0.0,0.0,resultado -0.29
+2027-01-01T15:56:57,PIERDE,White House press briefing room decommissioned by December 31?,Yes,86.1,0.0,0.0,resultado -0.43
+2027-01-01T15:56:57,PIERDE,Lee Jae-myung arrested before 2027?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:57,PIERDE,"Jensen Huang announced resignation or removal again by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:58,PIERDE,Will Trump pardon Young Thug before 2027?,Yes,2.5,0.0,0.0,resultado -0.01
+2027-01-01T15:56:59,PIERDE,Will 10 Fed rate cuts happen in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:59,PIERDE,Will Trump recognize Somaliland before 2027?,Yes,40.0,0.0,0.0,resultado -0.20
+2027-01-01T15:56:59,PIERDE,"Will Trump pardon Joe Exotic ""The Tiger King"" before 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:56:59,PIERDE,Will Trump pardon Martin Shkreli before 2027?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:00,PIERDE,"Will OpenAI launch a new consumer hardware product by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:00,PIERDE,"Will Trump try to fire Powell as Fed Board Member by December 31, 2026?",Yes,5.0,0.0,0.0,resultado -0.03
+2027-01-01T15:57:00,PIERDE,Will the US federal government take a stake in SpaceX?,Yes,5.9,0.0,0.0,resultado -0.03
+2027-01-01T15:57:01,PIERDE,Will the highest score achieved by a SpaceXAI Grok model on Humanity’s Last Exam,Yes,11.0,0.0,0.0,resultado -0.06
+2027-01-01T15:57:01,PIERDE,Sinaloa Gov. Ruben Rocha extradited to US by December 31?,Yes,10.0,0.0,0.0,resultado -0.05
+2027-01-01T15:57:01,PIERDE,"Ukraine coup attempt by December 31, 2026?",Yes,20.9,0.0,0.0,resultado -0.10
+2027-01-01T15:57:01,PIERDE,US government bans an open source AI model in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:02,PIERDE,"Ukraine election called by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:02,PIERDE,Google x SpaceX agree to put data centers in space by December 31?,Yes,40.0,0.0,0.0,resultado -0.20
+2027-01-01T15:57:03,PIERDE,"Next US-Iran senior diplomatic meeting by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:03,PIERDE,"U.S. agrees to a new trade deal with ""Pakistan"" before 2027?",Yes,10.0,0.0,0.0,resultado -0.05
+2027-01-01T15:57:04,PIERDE,China ballistic missile launch by December 31?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:04,PIERDE,"Will Ilhan Omar be deported by December 31, 2026?",Yes,8.5,0.0,0.0,resultado -0.04
+2027-01-01T15:57:04,PIERDE,"Ilhan Omar denaturalization case filed by December 31, 2026?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:05,PIERDE,Will Donald Trump visit Oregon in 2026?,Yes,67.8,0.0,0.0,resultado -0.34
+2027-01-01T15:57:05,PIERDE,"Will Kirsten Gillibrand vote ""Yea"" on the Clarity Act?",Yes,57.5,0.0,0.0,resultado -0.29
+2027-01-01T15:57:05,PIERDE,Will Donald Trump visit New Mexico in 2026?,Yes,5.0,0.0,0.0,resultado -0.03
+2027-01-01T15:57:05,PIERDE,"Will Lisa Blunt Rochester vote ""Yea"" on the Clarity Act?",Yes,5.0,0.0,0.0,resultado -0.03
+2027-01-01T15:57:06,PIERDE,Will Trump's approval rating hit 35% in 2026?,Yes,53.0,0.0,0.0,resultado -0.27
+2027-01-01T15:57:06,PIERDE,Will Trump's approval rating hit 25% in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:06,PIERDE,Will Trump's approval rating hit 30% in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:07,PIERDE,Will Trump's approval rating hit 20% in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:12,PIERDE,Will Trump's approval rating hit 50% in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:12,PIERDE,Will Trump's approval rating hit 44% in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T15:57:12,PIERDE,Will Trump's approval rating hit 46% in 2026?,Yes,100,0.0,0.0,resultado -0.50
