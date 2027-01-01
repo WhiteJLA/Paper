@@ -980,3 +980,13 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2027-01-01T15:57:12,PIERDE,Will Trump's approval rating hit 50% in 2026?,Yes,100,0.0,0.0,resultado -0.50
 2027-01-01T15:57:12,PIERDE,Will Trump's approval rating hit 44% in 2026?,Yes,100,0.0,0.0,resultado -0.50
 2027-01-01T15:57:12,PIERDE,Will Trump's approval rating hit 46% in 2026?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T22:06:51,LLENADA,244 or fewer votes for Hakeem Jeffries to be Speaker on first ballot?,Yes,5.0,0.005,0.025,
+2027-01-01T22:06:59,LLENADA,Will Trump sign the chip export bill from December 25 to 28?,Yes,100,0.005,0.5,
+2027-01-01T22:07:02,LLENADA,"Will Elon Musk post 280-299 tweets from December 29 to January 5, 2027?",Yes,100,0.005,0.5,
+2027-01-01T22:07:09,LLENADA,Will Mexico’s 2026 Annual Inflation be less than 2.50%?,Yes,100,0.005,0.5,
+2027-01-01T22:07:52,VENTA,"Will Elon Musk post 480-499 tweets from December 29 to January 5, 2027?",Yes,50.0,0.05,2.5,ganancia +2.25
+2027-01-01T22:08:14,PIERDE,"Will Elon Musk post 140-159 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T22:08:14,PIERDE,"Will Elon Musk post 160-179 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T22:08:14,PIERDE,"Will Elon Musk post 180-199 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T22:08:17,PIERDE,"Will Elon Musk post 65-89 tweets from December 31 to January 2, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-01T22:08:20,PIERDE,"Will Elon Musk post 90-114 tweets from December 31 to January 2, 2027?",Yes,100,0.0,0.0,resultado -0.50

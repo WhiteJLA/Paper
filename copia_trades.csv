@@ -189,3 +189,4 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2027-01-01T07:17:40+00:00","clima","GANA","Will the highest temperature in Atlanta be between 56°F and 57°F on December 31?","No","5.0","1.0","5.0","resultado +0.74"
 "2027-01-01T07:17:41+00:00","clima","PIERDE","Will the highest temperature in Toronto be 5°C on December 31?","Yes","5.0","0.0","0.0","resultado -2.40"
 "2027-01-01T15:57:15+00:00","clima","COMPRA","Will the highest temperature in Austin be between 78°F and 79°F on January 3?","No","5.0","0.68","3.432","él pagó 0.660"
+"2027-01-01T22:08:24+00:00","clima","PIERDE","Will the highest temperature in Shenzhen be 20°C on January 1?","No","5.0","0.0","0.0","resultado -3.63"
