@@ -1002,3 +1002,18 @@ fecha,accion,mercado,lado,acciones,precio,monto,nota
 2027-01-02T02:40:54,PIERDE,Will USD be at least 4.0M Iranian rials on December 31?,Yes,15.0,0.0,0.0,resultado -0.07
 2027-01-02T02:40:55,PIERDE,Will USD be between 3.5M and 4.0M Iranian rials on December 31?,Yes,100,0.0,0.0,resultado -0.50
 2027-01-02T02:41:01,PIERDE,"Will Elon Musk post 200-219 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-02T09:39:02,LLENADA,260-264 votes for Hakeem Jeffries to be Speaker on first ballot?,Yes,5.0,0.005,0.0251,
+2027-01-02T09:39:03,LLENADA,280 or more votes for Hakeem Jeffries to be Speaker on first ballot?,Yes,53.7,0.005,0.2683,
+2027-01-02T09:39:15,LLENADA,"Will Elon Musk post 300-319 tweets from December 29 to January 5, 2027?",Yes,100,0.005,0.5,
+2027-01-02T09:39:16,LLENADA,Will China’s CPI increase by at least 1.1% over the 12 month period ending in De,Yes,20.0,0.005,0.1,
+2027-01-02T09:39:52,VENTA,"Will Elon Musk post 500-519 tweets from December 29 to January 5, 2027?",Yes,50.0,0.05,2.5,ganancia +2.25
+2027-01-02T09:40:10,PIERDE,Will the average Ornn H200 rental price in December 2026 be above $8.00?,Yes,17.8,0.0,0.0,resultado -0.09
+2027-01-02T09:40:10,PIERDE,Will the average Ornn H200 rental price in December 2026 be above $7.00?,Yes,20.0,0.0,0.0,resultado -0.10
+2027-01-02T09:40:11,PIERDE,Will the average Ornn B200 rental price in December 2026 be above $9.60?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-02T09:40:12,PIERDE,Iran blockade lifted before Iran-Oman Hormuz agreement?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-02T09:40:13,PIERDE,"Will the Ornn H200 Index be between $2.50 and $3.00 on December 31, 2026?",Yes,24.9,0.0,0.0,resultado -0.12
+2027-01-02T09:40:13,PIERDE,Will the average Ornn H200 rental price in December 2026 be above $6.00?,Yes,20.0,0.0,0.0,resultado -0.10
+2027-01-02T09:40:14,PIERDE,Will the average Ornn H200 rental price in December 2026 be above $6.25?,Yes,100,0.0,0.0,resultado -0.50
+2027-01-02T09:40:14,PIERDE,"Will the Ornn B200 Index be between $9.00 and $9.50 on December 31, 2026?",Yes,85.3,0.0,0.0,resultado -0.43
+2027-01-02T09:40:17,PIERDE,"Will Elon Musk post 220-239 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50
+2027-01-02T09:40:18,PIERDE,"Will Elon Musk post 240-259 tweets from December 29 to January 5, 2027?",Yes,100,0.0,0.0,resultado -0.50

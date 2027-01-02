@@ -190,3 +190,7 @@ fecha,trader,accion,mercado,lado,acciones,precio,monto,nota
 "2027-01-01T07:17:41+00:00","clima","PIERDE","Will the highest temperature in Toronto be 5°C on December 31?","Yes","5.0","0.0","0.0","resultado -2.40"
 "2027-01-01T15:57:15+00:00","clima","COMPRA","Will the highest temperature in Austin be between 78°F and 79°F on January 3?","No","5.0","0.68","3.432","él pagó 0.660"
 "2027-01-01T22:08:24+00:00","clima","PIERDE","Will the highest temperature in Shenzhen be 20°C on January 1?","No","5.0","0.0","0.0","resultado -3.63"
+"2027-01-02T09:40:23+00:00","jumpinglemon","COMPRA","Will 'The Twin: Limited Series' be the #2 US Netflix show this week?","No","13","0.39","5.1714","él pagó 0.395"
+"2027-01-02T09:40:24+00:00","jumpinglemon","COMPRA","Will 'Goliath: Season 1' be the #2 US Netflix show this week?","Yes","24","0.21","5.1408","él pagó 0.279"
+"2027-01-02T09:40:24+00:00","jumpinglemon","VENTA","Will 'The Twin: Limited Series' be the #2 US Netflix show this week?","No","13","0.32","4.0768","resultado -1.09"
+"2027-01-02T09:40:24+00:00","jumpinglemon","VENTA","Will 'Goliath: Season 1' be the #2 US Netflix show this week?","Yes","24","0.13","3.0576","resultado -2.08"
